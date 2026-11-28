@@ -1,5 +1,22 @@
 [
  {
+  "version": "1.18.1",
+  "date": "2026-11-28",
+  "title": "Som da lava",
+  "resumo": "A lava agora ouve-se: ronca baixinho, borbulha e estala.",
+  "categorias": [
+   {
+    "nome": "Lava",
+    "itens": [
+     "Perto da lava ouve-se um ronco grave e contínuo, mais forte quanto mais lava houver à volta e do lado onde ela está.",
+     "De vez em quando rebentam bolhas (\"plop\"), umas vezes de um lado, outras do outro, e às vezes a lava cospe com uns estalidos.",
+     "Quanto mais lava houver perto, mais vezes se ouvem as bolhas. O volume segue a barra de som dos blocos nas opções."
+    ]
+   }
+  ],
+  "fotos": []
+ },
+ {
   "version": "1.18.0",
   "date": "2026-11-28",
   "title": "Baldes e lava a ferver",

@@ -1,8 +1,8 @@
 {
- "version": "1.18.0",
- "sha256": "456530d9096836d05ef9a373cee33868088e8e6bd4eb5948c43809843ae3cc90",
- "notes": "1.18.0: balde para apanhar e despejar água e lava; lava animada a ferver",
+ "version": "1.18.1",
+ "sha256": "acdb8a143aa0cea354885fb387630b8a635ca6976ec8bc432d9983e625c279fe",
+ "notes": "1.18.1: som da lava — ronco, bolhas e estalidos",
  "minShell": "1.9.4",
- "size": 1509606,
- "gz": 452268
+ "size": 1513642,
+ "gz": 453454
 }
