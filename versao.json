@@ -1,8 +1,8 @@
 {
- "version": "1.18.1",
- "sha256": "acdb8a143aa0cea354885fb387630b8a635ca6976ec8bc432d9983e625c279fe",
- "notes": "1.18.1: som da lava — ronco, bolhas e estalidos",
+ "version": "1.19.0",
+ "sha256": "12b37cdfcae04cc28b35c1d31fb1a0a0a47bbe9d4b328ee7335b08dd87ba63b5",
+ "notes": "1.19.0: relógio e espaços de bússola/relógio, templos com hieróglifos, animais que ardem e evitam lava, carris/carrinho/barco/armaduras melhorados, vozes dos animais, boia realista, menu 360°",
  "minShell": "1.9.4",
- "size": 1513642,
- "gz": 453454
+ "size": 1544607,
+ "gz": 463868
 }

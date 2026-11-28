@@ -1,5 +1,118 @@
 [
  {
+  "version": "1.19.0",
+  "date": "2026-11-28",
+  "title": "Relógio, templos novos e muitos melhoramentos",
+  "resumo": "Relógio e espaços para a bússola e o relógio, templos do deserto com hieróglifos, animais que ardem e fogem da lava, carris, carrinho, barco e armaduras melhorados, vozes novas dos animais e o menu com uma imagem 360° parada.",
+  "categorias": [
+   {
+    "nome": "Bússola e relógio",
+    "itens": [
+     "Novo relógio: quatro barras de ouro à volta de uma cristalite. O mostrador mostra o céu a rodar — o sol em cima ao meio-dia, a lua à meia-noite — e as horas, para se saber se é dia ou noite mesmo dentro das grutas.",
+     "No inventário, ao lado da armadura, há dois espaços novos: um com o desenho de uma bússola e outro com o de um relógio. O que lá puseres funciona sempre, sem precisares de o ter na mão."
+    ]
+   },
+   {
+    "nome": "Carris, carrinho e barco",
+    "itens": [
+     "Nova aba \"Transporte\" no inventário do modo criativo, com os carris, os carris aceleradores, o carrinho de mina, o barco e a sela.",
+     "Os carris na mão e no inventário têm agora a forma de carris, em vez de um bloco.",
+     "Os carris a subir um bloco ficam inteiros e inclinados, em vez de parecerem quatro degraus partidos.",
+     "O carrinho de mina foi redesenhado: chapas rebitadas, nervuras, cantoneiras, para-choques e rodas redondas que giram quando anda.",
+     "O barco tem remos que remam para a frente ou para trás conforme andas, e descansam quando paras."
+    ]
+   },
+   {
+    "nome": "Armaduras",
+    "itens": [
+     "As armaduras foram refeitas, com textura própria de cada material: couro cosido, ferro com rebites e cristalite facetada.",
+     "Têm mais peças: capacete com pala, proteções das faces, nasal e crista; peitoral com gola, emblema e ombreiras; calças com cinto e joelheiras; botas com canhão, biqueira e sola."
+    ]
+   },
+   {
+    "nome": "Animais e fogo",
+    "itens": [
+     "Os animais (e as criaturas) já não andam para perto de lava, de fogo nem de buracos fundos.",
+     "Quem cai na lava, entra no fogo ou é atingido por um raio pega fogo: fica envolvido em chamas animadas e perde vida enquanto arde. Os animais fogem a correr. A água e a chuva apagam o fogo.",
+     "As criaturas que ardem ao sol também aparecem a arder."
+    ]
+   },
+   {
+    "nome": "Sons",
+    "itens": [
+     "As vozes dos animais foram refeitas como vozes a sério (com a \"boca\" e a garganta simuladas): o balido trémulo da ovelha, o mugido comprido, os roncos, o cacarejar, o canto do galo a subir, o coaxar e os trinados da andorinha.",
+     "A nadar à superfície, o som de chapinhar ouve-se muito menos vezes."
+    ]
+   },
+   {
+    "nome": "Pesca",
+    "itens": [
+     "A boia é agora redonda, com uma antena, e flutua como uma boia a sério: cai, afunda um pouco, volta a subir e fica a ondular e a abanar com a água.",
+     "Antes de o peixe morder há uns toques pequenos, e quando morde a boia afunda de repente. Aparecem anéis na água à volta dela."
+    ]
+   },
+   {
+    "nome": "Templo do deserto",
+    "itens": [
+     "Os templos do deserto foram refeitos, maiores e mais trabalhados: pirâmide em degraus com faixas de hieróglifos, pórtico com duas torres, corredor decorado, salão com pilares talhados, duas câmaras laterais com baús e escadas escondidas até uma câmara do tesouro com quatro baús.",
+     "Blocos novos: arenito cortado, arenito liso, arenito talhado e quatro hieróglifos (olho, ave, chave e sol)."
+    ]
+   },
+   {
+    "nome": "Menu",
+    "itens": [
+     "O fundo do menu principal é agora uma imagem 360° parada, como no Minecraft: o jogo tira uma fotografia à volta de um sítio bonito e a câmara roda devagar sobre ela."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Bússola e relógio nos espaços novos",
+    "agora": "bussola_relogio.jpg"
+   },
+   {
+    "titulo": "Carris a subir inteiros e carris na mão",
+    "agora": "carris.jpg"
+   },
+   {
+    "titulo": "Carrinho de mina novo",
+    "agora": "carrinho.jpg"
+   },
+   {
+    "titulo": "Barco com remos",
+    "agora": "remos.jpg"
+   },
+   {
+    "titulo": "Armaduras de ferro, cristalite e couro",
+    "agora": "armaduras.jpg"
+   },
+   {
+    "titulo": "Animal a arder",
+    "agora": "a_arder.jpg"
+   },
+   {
+    "titulo": "Templo do deserto",
+    "agora": "templo.jpg"
+   },
+   {
+    "titulo": "Entrada do templo",
+    "agora": "templo_entrada.jpg"
+   },
+   {
+    "titulo": "Salão com pilares e hieróglifos",
+    "agora": "templo_salao.jpg"
+   },
+   {
+    "titulo": "Câmara do tesouro",
+    "agora": "templo_tesouro.jpg"
+   },
+   {
+    "titulo": "Fundo do menu (imagem 360°)",
+    "agora": "menu.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.18.1",
   "date": "2026-11-28",
   "title": "Som da lava",
