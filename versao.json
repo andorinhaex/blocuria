@@ -1,8 +1,8 @@
 {
- "version": "1.19.0",
- "sha256": "12b37cdfcae04cc28b35c1d31fb1a0a0a47bbe9d4b328ee7335b08dd87ba63b5",
- "notes": "1.19.0: relógio e espaços de bússola/relógio, templos com hieróglifos, animais que ardem e evitam lava, carris/carrinho/barco/armaduras melhorados, vozes dos animais, boia realista, menu 360°",
+ "version": "1.19.1",
+ "sha256": "6cbf93f6264a3b834b14ad039aa6c577c4ea86d9578a90160e4af75e50b9d3e0",
+ "notes": "1.19.1: som em 3D (HRTF) para criaturas, lava, carrinhos e outros jogadores",
  "minShell": "1.9.4",
- "size": 1544607,
- "gz": 463868
+ "size": 1546138,
+ "gz": 464519
 }

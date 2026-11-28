@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.19.1",
+  "date": "2026-11-28",
+  "title": "Som em 3D",
+  "resumo": "Os sons das criaturas, da lava, dos carrinhos e dos outros jogadores passam a ouvir-se em 3D.",
+  "categorias": [
+   {
+    "nome": "Som",
+    "itens": [
+     "Som em 3D: as vozes dos animais e das criaturas, as bolhas da lava, o barulho dos carrinhos nos carris e os sons dos outros jogadores vêm do sítio exato de onde saem — à esquerda, à direita, à frente, atrás, em cima ou em baixo.",
+     "Quando rodas a cabeça o som roda contigo, e quanto mais longe, mais baixo. Com auscultadores nota-se muito bem."
+    ]
+   }
+  ],
+  "fotos": []
+ },
+ {
   "version": "1.19.0",
   "date": "2026-11-28",
   "title": "Relógio, templos novos e muitos melhoramentos",
