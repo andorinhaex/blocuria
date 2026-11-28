@@ -1,5 +1,37 @@
 [
  {
+  "version": "1.18.0",
+  "date": "2026-11-28",
+  "title": "Baldes e lava a ferver",
+  "resumo": "Novo balde para apanhar e despejar água e lava, e a lava agora mexe-se e borbulha.",
+  "categorias": [
+   {
+    "nome": "Baldes",
+    "itens": [
+     "Novo balde: faz-se com três barras de ferro em forma de V (duas em cima, uma em baixo ao meio). Os baldes vazios juntam-se até 16.",
+     "Com o balde vazio na mão, clica com o botão direito na água ou na lava para a apanhar: fica um balde de água ou um balde de lava, e o sítio fica vazio.",
+     "Só se apanha o líquido da nascente (o que está parado); o que está a escorrer não dá.",
+     "Com o balde cheio, clica com o botão direito num bloco para despejar ao lado dele: a água ou a lava começa a escorrer a partir dali e o balde fica vazio.",
+     "O balde de lava serve de combustível na fornalha (arde muito tempo, mais de seis vezes o carvão) e devolve o balde vazio.",
+     "No modo criativo o balde nunca se gasta nem se enche."
+    ]
+   },
+   {
+    "nome": "Lava",
+    "itens": [
+     "A lava agora mexe-se: manchas de lava mais quente andam devagar, com cores que passam suavemente do vermelho escuro ao amarelo quase branco.",
+     "Aparecem bolhas que incham e rebentam, como se a lava estivesse a ferver."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Lava a ferver",
+    "agora": "lava.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.17.3",
   "date": "2026-11-28",
   "title": "Barcos e carrinhos no multijogador",

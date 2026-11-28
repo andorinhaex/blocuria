@@ -1,8 +1,8 @@
 {
- "version": "1.17.3",
- "sha256": "550e24277625782ed2c7a1c95e8ddeebf990ec144da8abe7999ed9f41df8f634",
- "notes": "1.17.3: barcos e carrinhos partilhados no multijogador",
+ "version": "1.18.0",
+ "sha256": "456530d9096836d05ef9a373cee33868088e8e6bd4eb5948c43809843ae3cc90",
+ "notes": "1.18.0: balde para apanhar e despejar água e lava; lava animada a ferver",
  "minShell": "1.9.4",
- "size": 1504706,
- "gz": 450520
+ "size": 1509606,
+ "gz": 452268
 }
