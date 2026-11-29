@@ -1,8 +1,8 @@
 {
- "version": "1.21.4",
- "sha256": "65b8c375ca6b2c62c80a92ba3bbf47f60863eafafcb50c9106b53cbe65e07f07",
- "notes": "1.21.4: faces do elmo espartano sem rebites.",
+ "version": "1.22.0",
+ "sha256": "bd30bcc91dba31800d95e646cc545e2dedd8dc252302ef7135516ec409f47d28",
+ "notes": "1.22.0: O Brasal — o mundo debaixo da rocha-mãe, com portal, bancada de fundição pesada, minérios novos, onze criaturas e o Guardião do Núcleo",
  "minShell": "1.9.4",
- "size": 1602840,
- "gz": 484821
+ "size": 1693161,
+ "gz": 517991
 }

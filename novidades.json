@@ -1,5 +1,86 @@
 [
  {
+  "version": "1.22.0",
+  "date": "2026-11-29",
+  "title": "O Brasal",
+  "resumo": "Por baixo da rocha-mãe há um mundo novo: o Brasal, vermelho e quente, com minérios novos, onze criaturas e um chefe no fundo da lava.",
+  "categorias": [
+   {
+    "nome": "Como lá chegar",
+    "itens": [
+     "Os Cristalinos têm agora 10% de hipótese de largar um fragmento de rocha-mãe.",
+     "Bancada de fundição pesada (obsidiana, ferro e uma fornalha): só arde com baldes de lava. Cada balde dá para duas peças, cada peça leva 30 segundos e o balde vazio fica lá.",
+     "Núcleo de rocha-mãe: na bancada pesada, um fragmento ao meio, cristalite nos quatro cantos e lingotes de ouro nos lados.",
+     "Portal: moldura de obsidiana de 4 por 5 com um núcleo em cada canto. Despeja-se lá dentro um balde de lava e o véu acende-se. Fica-se dentro do véu uns segundos e atravessa-se.",
+     "Do outro lado aparece um portal de volta (com núcleos gastos, que não se aproveitam)."
+    ]
+   },
+   {
+    "nome": "O mundo",
+    "itens": [
+     "Um só bioma, desolado: grandes cavernas entre um chão e um teto de rocha-mãe, mares de lava em baixo, colunas de basalto e campos de cinza.",
+     "Blocos novos: pedra-brasa, cinza (enterra os pés), basalto, pedra-brasa ardente (queima quem anda descalço), vidro vulcânico, tijolos de pedra-brasa e basalto polido.",
+     "Minérios novos: enxofre, ouro nativo, cristal de brasa (dá luz e é combustível), rubi de magma, ignite (o melhor metal) e, raros no teto, veios de rocha-mãe.",
+     "Não há céu, chuva nem água: a água ferve logo. Tem música e sons próprios."
+    ]
+   },
+   {
+    "nome": "Criaturas",
+    "itens": [
+     "Brasado (salamandra mansa) e Chama-viva (ave de fogo que voa por cima da lava).",
+     "Errante: um espectro que agarra e puxa. Fuliginoso: um morcego de fumo cuja mordida cega por uns segundos.",
+     "Serpente de lava: escondida na lava, sobe para morder ou cuspir fogo. Tecedeira de vidro: teias e presas.",
+     "Lesma de magma: deixa fogo para trás e divide-se em duas ao morrer.",
+     "Vigia de basalto: parece uma estátua até alguém minar perto; depois esmaga o chão.",
+     "Sentinela da rocha-mãe: flutua com pedras à volta e atira-as ou lança um feitiço.",
+     "Colosso de obsidiana: o gigante das cavernas. Anda apoiado nos punhos, ruge e esmaga.",
+     "Guardião do Núcleo: o chefe. Atira-se o coração de obsidiana do Colosso à lava e ele sobe do fundo."
+    ]
+   },
+   {
+    "nome": "Itens",
+    "itens": [
+     "Armadura e ferramentas de ignite: as melhores do jogo. A picareta precisa do núcleo de pedra do Vigia e é a única que parte os veios de rocha-mãe; cada peça de armadura tira um quinto do dano da lava.",
+     "Caldo de brasa (taça, escamas e gel de magma): dois minutos sem sentir o fogo.",
+     "O coração da Terra, que o Guardião larga, dá quatro núcleos na bancada pesada.",
+     "Novas conquistas, do fragmento até ao Guardião."
+    ]
+   },
+   {
+    "nome": "Multijogador",
+    "itens": [
+     "Quando alguém atravessa um portal, vão todos juntos."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "O Brasal",
+    "agora": "brasal.jpg"
+   },
+   {
+    "titulo": "O portal aceso",
+    "agora": "portal.jpg"
+   },
+   {
+    "titulo": "Bancada de fundição pesada",
+    "agora": "bancada.jpg"
+   },
+   {
+    "titulo": "As criaturas",
+    "agora": "criaturas.jpg"
+   },
+   {
+    "titulo": "Colosso de obsidiana",
+    "agora": "colosso.jpg"
+   },
+   {
+    "titulo": "Guardião do Núcleo",
+    "agora": "guardiao.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.21.4",
   "date": "2026-11-29",
   "title": "Elmo espartano sem rebites nas faces",
