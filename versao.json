@@ -1,8 +1,8 @@
 {
- "version": "1.20.0",
- "sha256": "5d21da77bd3b43bfec0d2dd34349a8f36851f4e401f9112e0e551e2356e8e7da",
- "notes": "1.20.0: Grande pirâmide, galeão afundado e fortaleza da vigia com enigmas, armadilhas, guardiões e salas secretas; armaduras medievais; ícones dos itens redesenhados.",
+ "version": "1.21.0",
+ "sha256": "14eb1017c1e75fcf17054a63992545f010b0dfb7db119c6bbc6b39ae5ae786df",
+ "notes": "1.21.0: armadura de cristalite pura (pesada) e de cristalite e ouro (leve); armadura de couro refeita.",
  "minShell": "1.9.4",
- "size": 1593542,
- "gz": 481975
+ "size": 1596684,
+ "gz": 482905
 }

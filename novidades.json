@@ -1,5 +1,59 @@
 [
  {
+  "version": "1.21.0",
+  "date": "2026-11-29",
+  "title": "Duas armaduras de cristalite e couro novo",
+  "resumo": "A armadura de couro foi refeita. A de cristalite passou a ter duas versões: a pura, que protege mais mas é pesada, e a de cristalite e ouro, que leva ouro na receita e é leve.",
+  "categorias": [
+   {
+    "nome": "Armadura de cristalite (pura)",
+    "itens": [
+     "Feita só com cristalite, como antes, e sem nenhum detalhe de ouro: placas de cristal com uma gema ao peito e uma crista de cristal no elmo.",
+     "É a que protege mais, mas a cristalite é pesada: com as quatro peças anda-se cerca de 12% mais devagar."
+    ]
+   },
+   {
+    "nome": "Armadura de cristalite e ouro (nova)",
+    "itens": [
+     "Leva um lingote de ouro em cada peça: capacete (cristalite, ouro, cristalite / cristalite, nada, cristalite), peitoral com o ouro no meio, calças com o ouro em cima ao meio e botas com o ouro nas duas casas de cima.",
+     "Tem os debruns de ouro, a coroa no elmo e a gema ao peito, mas já não tem capa.",
+     "Protege um pouco menos do que a pura, mas não pesa: anda-se à velocidade normal.",
+     "Também pode aparecer nos baús do túmulo da pirâmide e do camarote do capitão."
+    ]
+   },
+   {
+    "nome": "Armadura de couro",
+    "itens": [
+     "Desenho novo: capuz de couro com cinta na testa e gola sobre os ombros, corpete em painéis cosidos com atilhos, correia a tiracolo e cinto com fivela, braçadeiras, joelheiras e calças lisas."
+    ]
+   },
+   {
+    "nome": "Notas",
+    "itens": [
+     "Quem já tinha armadura de cristalite fica com a versão pura."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Ícones: couro, cristalite pura e cristalite e ouro",
+    "agora": "icones.jpg"
+   },
+   {
+    "titulo": "Armadura de couro nova (frente e costas)",
+    "agora": "couro.jpg"
+   },
+   {
+    "titulo": "Cristalite pura, sem ouro",
+    "agora": "cristalite.jpg"
+   },
+   {
+    "titulo": "Cristalite e ouro, sem capa",
+    "agora": "cristalite_ouro.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.20.0",
   "date": "2026-11-29",
   "title": "Estruturas antigas com enigmas, armaduras medievais e ícones novos",
