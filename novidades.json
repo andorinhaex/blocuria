@@ -1,5 +1,25 @@
 [
  {
+  "version": "1.22.1",
+  "date": "2026-11-29",
+  "title": "Ecrãs das fornalhas mais limpos",
+  "resumo": "Tirado o texto de explicação por baixo da fornalha e da bancada de fundição pesada.",
+  "categorias": [
+   {
+    "nome": "Interface",
+    "itens": [
+     "A fornalha e a bancada de fundição pesada deixaram de mostrar a frase de explicação por baixo das grelhas."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Bancada de fundição pesada",
+    "agora": "bancada.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.22.0",
   "date": "2026-11-29",
   "title": "O Brasal",

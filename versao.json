@@ -1,8 +1,8 @@
 {
- "version": "1.22.0",
- "sha256": "bd30bcc91dba31800d95e646cc545e2dedd8dc252302ef7135516ec409f47d28",
- "notes": "1.22.0: O Brasal — o mundo debaixo da rocha-mãe, com portal, bancada de fundição pesada, minérios novos, onze criaturas e o Guardião do Núcleo",
+ "version": "1.22.1",
+ "sha256": "d5dedc99a370ff63e49c70204f27433fc82e614de024aaa8988e79ba0a7af74d",
+ "notes": "1.22.1: tirado o texto de explicação da fornalha e da bancada de fundição pesada",
  "minShell": "1.9.4",
- "size": 1693161,
- "gz": 517991
+ "size": 1693215,
+ "gz": 517903
 }
