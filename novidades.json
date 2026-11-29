@@ -1,5 +1,25 @@
 [
  {
+  "version": "1.21.3",
+  "date": "2026-11-29",
+  "title": "Elmo espartano com couro liso",
+  "resumo": "O elmo espartano de couro passou a ter o couro liso em painéis, igual ao da barriga do peitoral.",
+  "categorias": [
+   {
+    "nome": "Armadura de couro",
+    "itens": [
+     "O elmo espartano deixou de ter os sulcos em losango: agora é de couro liso com costuras, como o peitoral. A crista vermelha e os rebites ficam iguais."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Elmo espartano com couro liso",
+    "agora": "elmo_liso.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.21.2",
   "date": "2026-11-29",
   "title": "Elmo de couro espartano",

@@ -1,8 +1,8 @@
 {
- "version": "1.21.2",
- "sha256": "2932c35b39493285559307921cb8def54725de95cd438206e1d3152ab8be0271",
- "notes": "1.21.2: elmo de couro espartano com crista de crina vermelha.",
+ "version": "1.21.3",
+ "sha256": "76ed709aee0dca1e5814e7641e375210c8df4b556a72c65f43947eba1f7c0b0d",
+ "notes": "1.21.3: elmo espartano com couro liso, igual ao do peitoral.",
  "minShell": "1.9.4",
- "size": 1601935,
- "gz": 484606
+ "size": 1602516,
+ "gz": 484754
 }
