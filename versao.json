@@ -1,8 +1,8 @@
 {
- "version": "1.21.0",
- "sha256": "14eb1017c1e75fcf17054a63992545f010b0dfb7db119c6bbc6b39ae5ae786df",
- "notes": "1.21.0: armadura de cristalite pura (pesada) e de cristalite e ouro (leve); armadura de couro refeita.",
+ "version": "1.21.1",
+ "sha256": "53f8f5bc15c0addaa4af16ef5c4831c2b94b3d6a45a63e43f79c1ebf7f74ea1a",
+ "notes": "1.21.1: elmo de couro trabalhado com máscara em T, faces compridas e franja.",
  "minShell": "1.9.4",
- "size": 1596684,
- "gz": 482905
+ "size": 1598325,
+ "gz": 483375
 }

@@ -1,5 +1,27 @@
 [
  {
+  "version": "1.21.1",
+  "date": "2026-11-29",
+  "title": "Elmo de couro trabalhado",
+  "resumo": "O capacete de couro passou a ser um elmo de couro trabalhado, com máscara e faces compridas.",
+  "categorias": [
+   {
+    "nome": "Armadura de couro",
+    "itens": [
+     "O capuz foi trocado por um elmo de couro trabalhado em relevo, com crista cosida em cruz e uma testeira com um ornamento em losango e rebites de latão.",
+     "Tem uma máscara em forma de T à frente (os olhos ficam à vista), faces compridas que descem abaixo do queixo e uma franja de tiras de couro atrás, na nuca.",
+     "O ícone do capacete também foi redesenhado."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Elmo de couro (frente, costas e ícone)",
+    "agora": "elmo_couro.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.21.0",
   "date": "2026-11-29",
   "title": "Duas armaduras de cristalite e couro novo",
