@@ -1,8 +1,8 @@
 {
- "version": "1.21.1",
- "sha256": "53f8f5bc15c0addaa4af16ef5c4831c2b94b3d6a45a63e43f79c1ebf7f74ea1a",
- "notes": "1.21.1: elmo de couro trabalhado com máscara em T, faces compridas e franja.",
+ "version": "1.21.2",
+ "sha256": "2932c35b39493285559307921cb8def54725de95cd438206e1d3152ab8be0271",
+ "notes": "1.21.2: elmo de couro espartano com crista de crina vermelha.",
  "minShell": "1.9.4",
- "size": 1598325,
- "gz": 483375
+ "size": 1601935,
+ "gz": 484606
 }

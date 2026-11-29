@@ -1,5 +1,27 @@
 [
  {
+  "version": "1.21.2",
+  "date": "2026-11-29",
+  "title": "Elmo de couro espartano",
+  "resumo": "O capacete de couro passou a ser um elmo espartano de couro trabalhado, com crista de crina vermelha.",
+  "categorias": [
+   {
+    "nome": "Armadura de couro",
+    "itens": [
+     "Novo elmo espartano: cobre a cara quase toda, com uma abertura em T para os olhos e a boca, faces compridas que descem abaixo do queixo e a nuca aberta para fora.",
+     "No cimo leva uma crista alta de crina vermelha, de trás para a frente.",
+     "O ícone do capacete de couro também mudou."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Elmo espartano de couro",
+    "agora": "elmo_espartano.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.21.1",
   "date": "2026-11-29",
   "title": "Elmo de couro trabalhado",
