@@ -1,5 +1,118 @@
 [
  {
+  "version": "1.20.0",
+  "date": "2026-11-29",
+  "title": "Estruturas antigas com enigmas, armaduras medievais e ícones novos",
+  "resumo": "A pirâmide, o navio e a torre foram substituídos por três estruturas grandes com enigmas, armadilhas, guardiões e salas secretas. As armaduras passaram a ser medievais e os ícones dos itens foram redesenhados.",
+  "categorias": [
+   {
+    "nome": "Grande pirâmide (deserto)",
+    "itens": [
+     "Uma pirâmide enorme, com 39 blocos de lado, no lugar do templo antigo.",
+     "O corredor da entrada tem placas de pressão que disparam dardos das paredes.",
+     "No salão há quatro pedras-símbolo nos pilares e uma porta selada que não se parte. Para a abrir, toca nas pedras pela ordem certa. A pista está gravada na parede. Quem se enganar apaga as pedras e leva com dardos.",
+     "Na galeria das agulhas, o chão está cheio de placas e é preciso saltar por cima delas. Na câmara das areias, o chão desfaz-se quando se pisa e há catos no fundo.",
+     "Há uma varanda a que só se chega a saltar de bloco em bloco.",
+     "Atrás da porta selada, uma escadaria desce até ao túmulo do rei, onde acordam guardiões.",
+     "Há também uma câmara esquecida que só se encontra de uma maneira. As inscrições dão pistas."
+    ]
+   },
+   {
+    "nome": "Galeão afundado (oceano)",
+    "itens": [
+     "Um navio grande no fundo do mar, com porão, castelo de popa e de proa, mastros partidos e um rombo no casco com ouro espalhado.",
+     "No porão está o diário de bordo, que diz por que ordem tocar nas pedras-símbolo para abrir o camarote do capitão. Tudo debaixo de água, por isso há que poupar o fôlego.",
+     "No camarote há guardiões, o tesouro do capitão e uma pista para outro tesouro escondido."
+    ]
+   },
+   {
+    "nome": "Fortaleza da vigia (montanhas)",
+    "itens": [
+     "Uma torre de quatro andares com escada em caracol, biblioteca, galeria de dardos e quarto do vigia.",
+     "No miradouro há quatro pedras-símbolo, uma virada para cada lado. Tocam-se seguindo o caminho do sol.",
+     "O enigma abre a entrada da cripta, que fica selada no chão da torre. Lá em baixo há celas, guardiões e a sala do tesouro, e uma das celas esconde um segredo."
+    ]
+   },
+   {
+    "nome": "Blocos e mecanismos novos",
+    "itens": [
+     "Porta selada, pedras-símbolo, pedra com inscrição (clique direito para ler), placa de pressão, lançadores de dardos (de arenito, madeira e pedra) e arenito rachado.",
+     "As placas de pressão, os lançadores de dardos e o arenito rachado estão no inventário do modo criativo, para fazeres as tuas armadilhas.",
+     "As armadilhas, os dardos e os enigmas funcionam no multijogador.",
+     "Duas conquistas novas: \"Decifrador\" e \"O que ninguém viu\".",
+     "As estruturas novas só aparecem em sítios do mapa que ainda não foram explorados."
+    ]
+   },
+   {
+    "nome": "Armaduras medievais",
+    "itens": [
+     "Couro: gibão acolchoado com pespontos, atilhos ao peito, cinto com fivela, ombreiras em duas camadas, gorro com abas e botas altas de cano dobrado.",
+     "Ferro: armadura de placas, com elmo fechado de viseira em fenda e respiradouros, gorjal, peitoral com aresta, faldas, ombreiras de três lâminas, cotoveleiras, manoplas, joelheiras e escarpes em lâminas.",
+     "Cristalite: armadura real, com debruns de ouro, coroa no elmo, emblema com uma gema ao peito e capa azul com orla dourada."
+    ]
+   },
+   {
+    "nome": "Ícones dos itens",
+    "itens": [
+     "Todos os ícones têm agora contorno da cor do próprio material e luz sempre de cima à esquerda, o que lhes dá volume.",
+     "Redesenhados à mão: maçã, pau, lingotes, trigo, pão, peixes, fio, barco, batatas, taça, sopa, fatia de melancia, carrinho de mina, bússola, relógio, baldes, couro, sementes, corantes, gelatinas e todas as armaduras.",
+     "O objeto que o boneco segura na mão é feito a partir do ícone, por isso também ficou melhor."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Ícones dos itens",
+    "antes": "icones_antes.jpg",
+    "agora": "icones.jpg"
+   },
+   {
+    "titulo": "Armaduras medievais: couro, ferro e cristalite (e a capa vista de trás)",
+    "agora": "armaduras.jpg"
+   },
+   {
+    "titulo": "Grande pirâmide",
+    "agora": "piramide.jpg"
+   },
+   {
+    "titulo": "Salão com as pedras-símbolo e a porta selada",
+    "agora": "piramide_salao.jpg"
+   },
+   {
+    "titulo": "A porta selada e a pista dos escribas",
+    "agora": "piramide_porta.jpg"
+   },
+   {
+    "titulo": "Túmulo do rei",
+    "agora": "piramide_tumulo.jpg"
+   },
+   {
+    "titulo": "Galeão afundado",
+    "agora": "galeao.jpg"
+   },
+   {
+    "titulo": "Porão do galeão com as pedras-símbolo",
+    "agora": "galeao_porao.jpg"
+   },
+   {
+    "titulo": "Camarote do capitão",
+    "agora": "galeao_camarote.jpg"
+   },
+   {
+    "titulo": "Fortaleza da vigia",
+    "agora": "fortaleza.jpg"
+   },
+   {
+    "titulo": "Miradouro com as pedras do caminho do sol",
+    "agora": "fortaleza_topo.jpg"
+   },
+   {
+    "titulo": "Cripta",
+    "agora": "fortaleza_cripta.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.19.1",
   "date": "2026-11-28",
   "title": "Som em 3D",

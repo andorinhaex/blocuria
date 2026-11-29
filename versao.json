@@ -1,8 +1,8 @@
 {
- "version": "1.19.1",
- "sha256": "6cbf93f6264a3b834b14ad039aa6c577c4ea86d9578a90160e4af75e50b9d3e0",
- "notes": "1.19.1: som em 3D (HRTF) para criaturas, lava, carrinhos e outros jogadores",
+ "version": "1.20.0",
+ "sha256": "5d21da77bd3b43bfec0d2dd34349a8f36851f4e401f9112e0e551e2356e8e7da",
+ "notes": "1.20.0: Grande pirâmide, galeão afundado e fortaleza da vigia com enigmas, armadilhas, guardiões e salas secretas; armaduras medievais; ícones dos itens redesenhados.",
  "minShell": "1.9.4",
- "size": 1546138,
- "gz": 464519
+ "size": 1593542,
+ "gz": 481975
 }
