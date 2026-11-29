@@ -1,5 +1,25 @@
 [
  {
+  "version": "1.21.4",
+  "date": "2026-11-29",
+  "title": "Elmo espartano sem rebites nas faces",
+  "resumo": "Tirados os dois rebites amarelos da frente das faces do elmo espartano.",
+  "categorias": [
+   {
+    "nome": "Armadura de couro",
+    "itens": [
+     "As faces do elmo espartano ficaram lisas, sem os dois rebites amarelos (no elmo e no ícone)."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Elmo espartano",
+    "agora": "elmo.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.21.3",
   "date": "2026-11-29",
   "title": "Elmo espartano com couro liso",

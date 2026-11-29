@@ -1,8 +1,8 @@
 {
- "version": "1.21.3",
- "sha256": "76ed709aee0dca1e5814e7641e375210c8df4b556a72c65f43947eba1f7c0b0d",
- "notes": "1.21.3: elmo espartano com couro liso, igual ao do peitoral.",
+ "version": "1.21.4",
+ "sha256": "65b8c375ca6b2c62c80a92ba3bbf47f60863eafafcb50c9106b53cbe65e07f07",
+ "notes": "1.21.4: faces do elmo espartano sem rebites.",
  "minShell": "1.9.4",
- "size": 1602516,
- "gz": 484754
+ "size": 1602840,
+ "gz": 484821
 }
