@@ -1,5 +1,82 @@
 [
  {
+  "version": "1.22.2",
+  "date": "2026-12-02",
+  "title": "Grutas a sério e muitas correções",
+  "resumo": "Grutas mais escuras e mais perigosas, minérios raros mais raros, pirâmides que assentam no terreno, a andorinha como o lobo e uma série de erros corrigidos.",
+  "categorias": [
+   {
+    "nome": "Grutas e minérios",
+    "itens": [
+     "As grutas estão mais escuras: é preciso levar tochas.",
+     "Os cristais das grutas deixaram de brilhar e as grutas de musgo são mais raras.",
+     "A cristalite é mais rara e a safira ainda mais.",
+     "Dentro das grutas já não se vê nem se ouve a chuva nem os trovões."
+    ]
+   },
+   {
+    "nome": "Criaturas",
+    "itens": [
+     "As criaturas hostis aparecem como no Minecraft: só no escuro total (as tochas protegem), longe do jogador, e muito mais nas grutas.",
+     "O morcego e o abutre investem mais depressa.",
+     "O geadeiro só aparece de noite e derrete ao sol.",
+     "O espantalho maldito só aparece perto de um espantalho posto no chão.",
+     "De dia, os aldeões já não fogem dos lobos.",
+     "Só se pode ter uma andorinha. Obedece como o lobo (segue ou fica sentada) e defende o dono, a mergulhar sobre quem o ataca.",
+     "O brasado tem patas mais compridas e anda levantado do chão."
+    ]
+   },
+   {
+    "nome": "Mundo",
+    "itens": [
+     "As pirâmides são mais raras, só aparecem em sítios planos e o terreno à volta desce ou sobe em rampa até elas.",
+     "O para-raios é agora um espigão de ferro.",
+     "A fome desce mais depressa a andar, a correr, a saltar e a lutar.",
+     "O jogo guarda o mundo automaticamente de 15 em 15 minutos (e sempre que se sai ou se muda de janela)."
+    ]
+   },
+   {
+    "nome": "Correções",
+    "itens": [
+     "Abrir um baú ou uma fornalha a meio de um salto já não deixa o jogador parado no ar.",
+     "No multijogador, o outro jogador vê os itens a entrar e a sair da bancada de fundição pesada.",
+     "No multijogador, o boneco do amigo já não olha para baixo de repente.",
+     "Agora vê-se o outro jogador a arder (e o próprio boneco, em terceira pessoa).",
+     "A espada já não fica enterrada na mão, na primeira e na terceira pessoa.",
+     "Os aldeões deitam-se a direito na cama, sem a cabeça dentro da parede.",
+     "É mais fácil apanhar água e lava com o balde: se se apontar para a água a escorrer, o balde vai buscar a nascente mais perto.",
+     "O mapa na mão fica mais acima, sem ficar tapado pela barra.",
+     "Clicar com um item fora da janela do inventário deita-o ao chão (clique direito deita só um).",
+     "Tirado o quadrado cinzento dentro da moldura do item escolhido.",
+     "A janela do boneco no inventário é maior, para se ver o penacho do capacete de couro.",
+     "A imagem do menu principal aparece logo ao abrir o jogo."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Grutas mais escuras",
+    "agora": "gruta.jpg"
+   },
+   {
+    "titulo": "Pirâmide assente no terreno",
+    "agora": "piramide.jpg"
+   },
+   {
+    "titulo": "Mapa mais acima",
+    "agora": "mapa.jpg"
+   },
+   {
+    "titulo": "Espada na mão",
+    "agora": "espada.jpg"
+   },
+   {
+    "titulo": "Brasado com patas",
+    "agora": "brasado.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.22.1",
   "date": "2026-11-29",
   "title": "Ecrãs das fornalhas mais limpos",
