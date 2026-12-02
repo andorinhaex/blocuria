@@ -1,5 +1,89 @@
 [
  {
+  "version": "1.23.0",
+  "date": "2026-12-02",
+  "title": "Templos em ruínas",
+  "resumo": "O Brasal ganhou templos em ruínas onde se invocam os chefes, pedra-luz pendurada no teto e ruínas de portais nos dois mundos. No multijogador, cada um atravessa o portal sozinho.",
+  "categorias": [
+   {
+    "nome": "Templos em ruínas",
+    "itens": [
+     "Templo do Colosso: um salão enorme de tijolos e colunas partidas, guardado por quatro Vigias de basalto parados como estátuas, que acordam quando alguém entra.",
+     "No meio do templo há um altar: clique direito com um núcleo de pedra (larga-o o Vigia) e o Colosso de obsidiana sobe do chão.",
+     "Arena do Guardião: um anfiteatro à volta de um fosso de lava, guardado por três Sentinelas. No altar da ilha do meio, o coração de obsidiana do Colosso faz subir o Guardião do Núcleo.",
+     "O Colosso e o Guardião só aparecem assim; o Vigia e a Sentinela só aparecem nos templos, como guardas. Os guardas mortos não voltam.",
+     "Cada templo tem dois baús com tesouros do Brasal.",
+     "Comandos /estrutura colosso e /estrutura guardiao (no Brasal)."
+    ]
+   },
+   {
+    "nome": "Chefes e guardas",
+    "itens": [
+     "O Colosso mexe-se com mais peso e sem saltos de pose: balança o corpo ao andar, respira quando está parado e balança o braço para trás antes do soco.",
+     "Ataque novo do Colosso: a investida — baixa a cabeça, raspa o chão e carrega em linha reta. Se bater numa parede, fica atordoado.",
+     "O Vigia de basalto anda com mais peso e tem um salto: agacha-se, salta para cima de quem estiver longe e aterra com uma onda de choque.",
+     "A Sentinela inclina-se para onde vai e tem o anel de pedras: as pedras giram cada vez mais depressa e são atiradas todas para fora.",
+     "Ataques do Guardião mais visíveis: marcas a piscar no chão onde vai cair a chuva de fogo, onda de choque no rugido, rasto de fogo nas garras e brasas a juntar-se antes das bolas de fogo.",
+     "Ataque novo do Guardião: a onda de lava, um anel de fogo que corre pelo chão. Salta-se por cima."
+    ]
+   },
+   {
+    "nome": "Brasal",
+    "itens": [
+     "Pedra-luz: cachos amarelos pendurados no teto, como a pedra luminosa do Nether. Dá luz máxima, parte-se à mão e larga cristais de brasa; quatro cristais voltam a fazer um bloco.",
+     "As criaturas aparecem como no Nether: longe do jogador, em qualquer luz, cada espécie com o seu peso, algumas em grupo, até um limite.",
+     "Saíram a lesma de magma, a chama-viva e a serpente de lava. O gel de magma passa a vir do Brasado e a pena de fogo do Fuliginoso.",
+     "A cegueira passou para o Errante: quando agarra e puxa, também cega."
+    ]
+   },
+   {
+    "nome": "Ruínas de portais",
+    "itens": [
+     "No mundo normal e no Brasal há portais abandonados: molduras de obsidiana partidas, de pé ou caídas, com núcleos gastos, pedra-brasa à volta e um baú.",
+     "Comando /estrutura portal."
+    ]
+   },
+   {
+    "nome": "Multijogador",
+    "itens": [
+     "Atravessar um portal já não leva os outros: cada um muda de mundo sozinho.",
+     "Quem fica sozinho noutro mundo continua a jogar normalmente (criaturas, baús, itens no chão), e o que muda fica guardado no mundo do anfitrião.",
+     "Quando voltam a estar no mesmo mundo, veem-se outra vez e tudo volta a ser partilhado."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Templo do Colosso",
+    "agora": "templo.jpg"
+   },
+   {
+    "titulo": "O Colosso a sair do chão",
+    "agora": "colosso.jpg"
+   },
+   {
+    "titulo": "Arena do Guardião",
+    "agora": "arena.jpg"
+   },
+   {
+    "titulo": "Chuva de fogo com marcas no chão",
+    "agora": "chuva.jpg"
+   },
+   {
+    "titulo": "Vigia a saltar",
+    "agora": "vigia.jpg"
+   },
+   {
+    "titulo": "Pedra-luz",
+    "agora": "pedraluz.jpg"
+   },
+   {
+    "titulo": "Ruína de portal",
+    "agora": "ruina.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.22.2",
   "date": "2026-12-02",
   "title": "Grutas a sério e muitas correções",

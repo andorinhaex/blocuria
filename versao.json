@@ -1,8 +1,8 @@
 {
- "version": "1.22.2",
- "sha256": "290041b6b19498d9ece9e900773bb36556caa58949b59ab101290cd569ba0007",
- "notes": "1.22.2: grutas mais escuras, criaturas como no Minecraft, minérios raros, pirâmides, andorinha, correções",
+ "version": "1.23.0",
+ "sha256": "faedffb42d33454d53ac328fe526c5421baa72e7a5dc05a159382b1c73ab2827",
+ "notes": "1.23.0: templos em ruínas, pedra-luz, ruínas de portais, portal individual no multijogador",
  "minShell": "1.9.4",
- "size": 1701551,
- "gz": 520789
+ "size": 1729979,
+ "gz": 531082
 }
