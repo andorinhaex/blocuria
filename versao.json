@@ -1,8 +1,8 @@
 {
- "version": "1.25.1",
- "sha256": "e1915c502018d7065f7778568186855be452c48352cefd3f8634b846e3837845",
- "notes": "1.25.1: pêndulo de rubi na bancada de fundição pesada",
+ "version": "1.26.0",
+ "sha256": "586152eb0c72132b26011ec62f7e816631d3fd33db9e77dcabcc73161704588e",
+ "notes": "1.26.0: martelo do Colosso, asas de brasa e combustíveis do Brasal na bancada pesada",
  "minShell": "1.9.4",
- "size": 1752509,
- "gz": 538847
+ "size": 1760823,
+ "gz": 541834
 }

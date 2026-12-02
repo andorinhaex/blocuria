@@ -1,5 +1,48 @@
 [
  {
+  "version": "1.26.0",
+  "date": "2026-12-02",
+  "title": "Martelo e asas",
+  "resumo": "Os chefes do Brasal valem a pena: o Colosso larga a cabeça do seu martelo e o Guardião a membrana das asas de brasa. Os dois fazem-se na bancada pesada, que agora arde mais depressa com combustíveis do Brasal.",
+  "categorias": [
+   {
+    "nome": "Martelo do Colosso",
+    "itens": [
+     "O Colosso larga a cabeça do martelo. Na bancada de fundição pesada: obsidiana, cabeça do martelo e obsidiana em cima; dois lingotes de ignite em coluna por baixo (o cabo).",
+     "Bate muito forte (12) mas devagar.",
+     "Clique direito no chão: esmaga o chão e solta uma onda de choque que magoa e atira ao ar as criaturas à volta (menos animais domados e aldeões). Depois tem de descansar 4 segundos."
+    ]
+   },
+   {
+    "nome": "Asas de brasa",
+    "itens": [
+     "O Guardião larga a membrana de brasa. Na bancada pesada: pena de fogo, membrana e pena de fogo em cima; escamas de brasa, lingote de ignite e escamas de brasa no meio; penas de fogo nos cantos de baixo.",
+     "Vestem-se no lugar do peitoral. No ar, carrega no Espaço para abrir as asas e planar.",
+     "Olhar para baixo dá velocidade; olhar para cima faz subir, gastando velocidade. Um cristal de brasa na mão (clique direito) dá um impulso.",
+     "Gastam-se a voar (um ponto por segundo). Repara-se na bancada pesada: escamas de brasa, as asas e escamas de brasa, em linha.",
+     "Bater numa parede a grande velocidade magoa. Os outros jogadores veem-te deitado, de asas abertas."
+    ]
+   },
+   {
+    "nome": "Bancada de fundição pesada",
+    "itens": [
+     "Arde agora também com combustíveis do Brasal, mais depressa do que a lava (30 s por coisa):",
+     "gel de magma — 15 s, faz 1 coisa; cristal de brasa — 12 s, faz 1; pena de fogo — 10 s, faz 2; lamparina do errante — 10 s, faz 4. O balde de lava continua: 30 s, faz 2."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "A planar com as asas de brasa",
+    "agora": "asas.jpg"
+   },
+   {
+    "titulo": "De frente",
+    "agora": "asas2.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.25.1",
   "date": "2026-12-02",
   "title": "Pêndulo na bancada pesada",
