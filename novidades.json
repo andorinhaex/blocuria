@@ -1,5 +1,26 @@
 [
  {
+  "version": "1.24.2",
+  "date": "2026-12-02",
+  "title": "Olhos vermelhos mais certos",
+  "resumo": "Na lua nova, os olhos vermelhos das criaturas ficaram no sítio certo e com o brilho do tamanho dos olhos.",
+  "categorias": [
+   {
+    "nome": "Lua nova",
+    "itens": [
+     "Os olhos vermelhos já não pintam a cara toda nem outras partes do corpo (os cristais do Cristalino, a boca do lobo…): só os olhos ficam vermelhos.",
+     "O brilho à volta de cada olho é mais pequeno e acompanha o tamanho do olho."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Criaturas na lua nova",
+    "agora": "luanova.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.24.1",
   "date": "2026-12-02",
   "title": "Sai o Fuliginoso",
