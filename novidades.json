@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.25.1",
+  "date": "2026-12-02",
+  "title": "Pêndulo na bancada pesada",
+  "resumo": "O pêndulo de rubi passou a fazer-se na bancada de fundição pesada.",
+  "categorias": [
+   {
+    "nome": "Receitas",
+    "itens": [
+     "Pêndulo de rubi: na bancada de fundição pesada, numa coluna — fio de vidro em cima, lingote de ouro no meio e rubi de magma em baixo. Já não se faz na mesa de trabalho."
+    ]
+   }
+  ],
+  "fotos": []
+ },
+ {
   "version": "1.25.0",
   "date": "2026-12-02",
   "title": "Encontrar os chefes",
@@ -8,7 +23,7 @@
    {
     "nome": "Pêndulo de rubi",
     "itens": [
-     "Faz-se na mesa de trabalho, numa coluna: fio de vidro em cima, lingote de ouro no meio e rubi de magma em baixo.",
+     "Faz-se na bancada de fundição pesada, numa coluna: fio de vidro em cima, lingote de ouro no meio e rubi de magma em baixo.",
      "Com ele na mão, no Brasal, aparece o pêndulo no canto do ecrã: inclina-se para o lado do Templo do Colosso mais próximo. Se o templo estiver atrás, balança de um lado para o outro.",
      "Quanto mais perto, mais o pêndulo treme e mais o rubi brilha. Diz também se está longe, perto, muito perto ou mesmo ali."
     ]
