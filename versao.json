@@ -1,8 +1,8 @@
 {
- "version": "1.26.0",
- "sha256": "586152eb0c72132b26011ec62f7e816631d3fd33db9e77dcabcc73161704588e",
- "notes": "1.26.0: martelo do Colosso, asas de brasa e combustíveis do Brasal na bancada pesada",
+ "version": "1.26.1",
+ "sha256": "948375bccbd80cc66c936e0872cf0731d08b40a0a8fc964a45ebdb3d1572bade",
+ "notes": "1.26.1: martelo e asas em 3D, novos controlos das asas, pêndulo na mão, lamparina decorativa",
  "minShell": "1.9.4",
- "size": 1760823,
- "gz": 541834
+ "size": 1774162,
+ "gz": 546730
 }

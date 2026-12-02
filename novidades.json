@@ -1,5 +1,69 @@
 [
  {
+  "version": "1.26.1",
+  "date": "2026-12-02",
+  "title": "Martelo, asas e pêndulo melhorados",
+  "resumo": "O martelo do Colosso e as asas ganharam modelos 3D novos, as asas voam de outra maneira e o pêndulo de rubi mexe-se na tua mão para te levar ao Templo do Colosso.",
+  "categorias": [
+   {
+    "nome": "Martelo do Colosso",
+    "itens": [
+     "Novo modelo 3D de martelo de guerra nórdico, com runas a brilhar na cabeça e o cabo enrolado em couro.",
+     "O ícone no inventário é agora igual ao martelo que tens na mão."
+    ]
+   },
+   {
+    "nome": "Asas",
+    "itens": [
+     "Novo modelo 3D de asas de dragão presas às costas, com ossos, garras e membrana. Fecham-se quando estás no chão e abrem-se a voar.",
+     "Carrega duas vezes depressa no Espaço para dar um impulso para cima e abrir as asas.",
+     "A voar, carrega no Shift para dar um impulso para a frente.",
+     "Os impulsos gastam fome; com pouca fome as asas não te levantam.",
+     "A pena de fogo saiu do jogo. As asas fazem-se agora com membranas de morcego (largadas pelos guinchos): membrana de morcego, membrana de brasa e membrana de morcego em cima; escamas de brasa, lingote de ignite e escamas de brasa no meio; membranas de morcego nos cantos de baixo."
+    ]
+   },
+   {
+    "nome": "Pêndulo de rubi",
+    "itens": [
+     "Já não aparece nada no canto do ecrã: é o próprio pêndulo, na tua mão, que inclina o rubi para o lado onde está o Templo do Colosso.",
+     "Quanto mais perto estás, mais o rubi brilha e treme."
+    ]
+   },
+   {
+    "nome": "Lamparina do errante",
+    "itens": [
+     "Agora pousa-se no chão como decoração: uma lanterna em 3D com vidro, chama azul e asa. Dá alguma luz.",
+     "Já não serve de combustível na bancada pesada."
+    ]
+   },
+   {
+    "nome": "Melhorias",
+    "itens": [
+     "No modo criativo, o boneco do jogador aparece em todas as abas do inventário.",
+     "O nome do item que tens na mão aparece mais acima, para não ficar por baixo dos corações e da comida."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Martelo do Colosso",
+    "agora": "martelo.jpg"
+   },
+   {
+    "titulo": "Asas abertas",
+    "agora": "asas.jpg"
+   },
+   {
+    "titulo": "Pêndulo a apontar para o templo",
+    "agora": "pendulo.jpg"
+   },
+   {
+    "titulo": "Lamparina do errante no chão",
+    "agora": "lamparina.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.26.0",
   "date": "2026-12-02",
   "title": "Martelo e asas",
