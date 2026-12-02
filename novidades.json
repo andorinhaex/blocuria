@@ -1,5 +1,45 @@
 [
  {
+  "version": "1.25.0",
+  "date": "2026-12-02",
+  "title": "Encontrar os chefes",
+  "resumo": "Dois objetos novos para encontrar os templos do Brasal: o pêndulo de rubi leva ao Templo do Colosso e a bússola do Núcleo (feita com o olho que só o Colosso larga) leva à Arena do Guardião.",
+  "categorias": [
+   {
+    "nome": "Pêndulo de rubi",
+    "itens": [
+     "Faz-se na mesa de trabalho, numa coluna: fio de vidro em cima, lingote de ouro no meio e rubi de magma em baixo.",
+     "Com ele na mão, no Brasal, aparece o pêndulo no canto do ecrã: inclina-se para o lado do Templo do Colosso mais próximo. Se o templo estiver atrás, balança de um lado para o outro.",
+     "Quanto mais perto, mais o pêndulo treme e mais o rubi brilha. Diz também se está longe, perto, muito perto ou mesmo ali."
+    ]
+   },
+   {
+    "nome": "Olho do Colosso",
+    "itens": [
+     "O Colosso de obsidiana passa a largar o Olho do Colosso, além do coração de obsidiana. Só ele o larga."
+    ]
+   },
+   {
+    "nome": "Bússola do Núcleo",
+    "itens": [
+     "Faz-se na bancada de fundição pesada: o olho do Colosso no meio, lingotes de ouro em cima e dos lados e uma bússola em baixo.",
+     "Com ela na mão, no Brasal, a agulha de magma aponta para a Arena do Guardião mais próxima e pulsa mais depressa quando se está perto.",
+     "Assim a ordem fica certa: primeiro encontra-se e derrota-se o Colosso, depois a bússola leva à arena, onde o coração de obsidiana acorda o Guardião."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Pêndulo de rubi",
+    "agora": "pendulo.jpg"
+   },
+   {
+    "titulo": "Bússola do Núcleo",
+    "agora": "bussola.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.24.3",
   "date": "2026-12-02",
   "title": "Olhos vermelhos afinados",

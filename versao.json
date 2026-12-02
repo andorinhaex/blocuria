@@ -1,8 +1,8 @@
 {
- "version": "1.24.3",
- "sha256": "4e47026f4652dad50a1bd573e2638c21fdbe1f1e36e155e1fb9ac5b57bceacc3",
- "notes": "1.24.3: olhos vermelhos da lua nova afinados",
+ "version": "1.25.0",
+ "sha256": "da5d72677746499762d93e2a8ac2cf81ac07560d29a18b80c7a1e33be091302b",
+ "notes": "1.25.0: pêndulo de rubi e bússola do Núcleo para encontrar os chefes",
  "minShell": "1.9.4",
- "size": 1745646,
- "gz": 536582
+ "size": 1752104,
+ "gz": 538746
 }
