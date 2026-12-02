@@ -1,5 +1,26 @@
 [
  {
+  "version": "1.24.3",
+  "date": "2026-12-02",
+  "title": "Olhos vermelhos afinados",
+  "resumo": "Na lua nova, cada criatura hostil tem agora os olhos certos marcados, com um brilho redondo e suave.",
+  "categorias": [
+   {
+    "nome": "Lua nova",
+    "itens": [
+     "Os olhos de cada criatura (Sombra, Bolhoso, Tecedeira, Ferrão, lobo, Espantalho, Guincho, Cristalino e Geadeiro) foram marcados um a um: só esses ficam vermelhos.",
+     "O brilho deixou de ser um quadrado: é uma luz redonda e suave à volta de cada olho, que acompanha a cabeça quando ela mexe."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Criaturas na lua nova",
+    "agora": "luanova.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.24.2",
   "date": "2026-12-02",
   "title": "Olhos vermelhos mais certos",

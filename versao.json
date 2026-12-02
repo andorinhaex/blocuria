@@ -1,8 +1,8 @@
 {
- "version": "1.24.2",
- "sha256": "af089353964b65a25d0945b7fe6edd02bbbd7157be78250bf2be1e98dc704d23",
- "notes": "1.24.2: olhos vermelhos da lua nova no sítio certo",
+ "version": "1.24.3",
+ "sha256": "4e47026f4652dad50a1bd573e2638c21fdbe1f1e36e155e1fb9ac5b57bceacc3",
+ "notes": "1.24.3: olhos vermelhos da lua nova afinados",
  "minShell": "1.9.4",
- "size": 1744509,
- "gz": 536209
+ "size": 1745646,
+ "gz": 536582
 }
