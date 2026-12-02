@@ -1,8 +1,8 @@
 {
- "version": "1.24.0",
- "sha256": "e8682fbc463c636a0948d3d986cadcd14c9c1eceef58e446fdd73b868e8f3121",
- "notes": "1.24.0: fases da lua, nome do jogador, comandos novos, batotas, geração mais rápida",
+ "version": "1.24.1",
+ "sha256": "ae766b93098710d332b26c32a41a1c07ee2a6ad2b8e2dadbcc2361c1221969b5",
+ "notes": "1.24.1: sai o Fuliginoso",
  "minShell": "1.9.4",
- "size": 1744704,
- "gz": 536446
+ "size": 1743332,
+ "gz": 535831
 }

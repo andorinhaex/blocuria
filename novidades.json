@@ -1,5 +1,22 @@
 [
  {
+  "version": "1.24.1",
+  "date": "2026-12-02",
+  "title": "Sai o Fuliginoso",
+  "resumo": "O Fuliginoso (o morcego de fumo) saiu do Brasal. A fuligem e a pena de fogo passam a vir do Errante.",
+  "categorias": [
+   {
+    "nome": "Brasal",
+    "itens": [
+     "O Fuliginoso já não aparece; os que existiam desaparecem.",
+     "O Errante larga agora mais fuligem e, às vezes, uma pena de fogo. A cegueira continua no puxão do Errante.",
+     "No Brasal aparecem agora o Errante, a Tecedeira de vidro e o Brasado (e os guardas e chefes nos templos)."
+    ]
+   }
+  ],
+  "fotos": []
+ },
+ {
   "version": "1.24.0",
   "date": "2026-12-02",
   "title": "Lua nova",
