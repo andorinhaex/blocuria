@@ -1,5 +1,70 @@
 [
  {
+  "version": "1.24.0",
+  "date": "2026-12-02",
+  "title": "Lua nova",
+  "resumo": "A lua tem fases e na lua nova as noites são perigosas. Há nome para o jogador, comandos com sugestões e batotas escolhidas ao criar o mundo. O mundo gera-se duas vezes mais depressa.",
+  "categorias": [
+   {
+    "nome": "Lua",
+    "itens": [
+     "A lua tem oito fases, uma por noite, como no Minecraft: cheia, minguante, nova, crescente…",
+     "Na lua nova, de noite, as criaturas hostis têm mais 50% de vida, batem mais, são mais rápidas, veem de mais longe, atacam mais vezes e têm os olhos vermelhos a brilhar. Também aparecem mais.",
+     "Ao anoitecer na lua nova aparece um aviso. De manhã tudo volta ao normal.",
+     "Comando /lua para ver a fase (com batotas, /lua nova ou /lua cheia muda-a)."
+    ]
+   },
+   {
+    "nome": "Nome do jogador",
+    "itens": [
+     "Em Personalizar o boneco há agora o campo \"O teu nome\". É esse nome que os outros veem por cima do boneco no multijogador, tanto se abrires o mundo como se entrares no de outro."
+    ]
+   },
+   {
+    "nome": "Comandos",
+    "itens": [
+     "Ao escrever / aparecem sugestões com o que cada comando faz; o Tab completa o comando e o que vem a seguir (itens, criaturas, estruturas, biomas, modos).",
+     "Comandos novos que juntam vários: /modo, /tempo, /clima. Os antigos (/criativo, /dia, /chuva…) continuam a funcionar.",
+     "Nomes alternativos em inglês (/give, /tp, /time, /weather, /gamemode, /summon, /kill…).",
+     "/tp aceita posições relativas: /tp ~ ~20 ~ sobe 20 blocos.",
+     "Um erro de escrita mostra o comando parecido (\"Querias dizer /dar?\"). /ajuda dar explica um comando."
+    ]
+   },
+   {
+    "nome": "Batotas",
+    "itens": [
+     "Ao criar um mundo em sobrevivência escolhe-se se há batotas. Sem batotas não se muda de modo de jogo e só há comandos de informação (/ajuda, /pos, /semente, /lua, /conquistas, /musica, /batotas).",
+     "Os mundos em criativo e os mundos que já existiam ficam com batotas."
+    ]
+   },
+   {
+    "nome": "Mais rápido",
+    "itens": [
+     "O mundo normal gera-se cerca de 2,5 vezes mais depressa e o Brasal quase 2 vezes, com o mesmo resultado (os mundos antigos continuam iguais).",
+     "Limpeza do código: tirado código antigo que já não se usava."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Lua nova: olhos vermelhos",
+    "agora": "luanova.jpg"
+   },
+   {
+    "titulo": "Comandos com sugestões",
+    "agora": "comandos.jpg"
+   },
+   {
+    "titulo": "Nome por cima do boneco",
+    "agora": "nome.jpg"
+   },
+   {
+    "titulo": "Os itens do Brasal",
+    "agora": "brasal_itens.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.23.0",
   "date": "2026-12-02",
   "title": "Templos em ruínas",

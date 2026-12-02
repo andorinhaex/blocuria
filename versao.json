@@ -1,8 +1,8 @@
 {
- "version": "1.23.0",
- "sha256": "faedffb42d33454d53ac328fe526c5421baa72e7a5dc05a159382b1c73ab2827",
- "notes": "1.23.0: templos em ruínas, pedra-luz, ruínas de portais, portal individual no multijogador",
+ "version": "1.24.0",
+ "sha256": "e8682fbc463c636a0948d3d986cadcd14c9c1eceef58e446fdd73b868e8f3121",
+ "notes": "1.24.0: fases da lua, nome do jogador, comandos novos, batotas, geração mais rápida",
  "minShell": "1.9.4",
- "size": 1729979,
- "gz": 531082
+ "size": 1744704,
+ "gz": 536446
 }
