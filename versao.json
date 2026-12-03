@@ -1,8 +1,8 @@
 {
- "version": "1.27.0",
- "sha256": "d9b1d7326d873878360400a9186b1f5dd1129abe770d2af786d69688d8e1ed7e",
- "notes": "1.27.0: planalto calcário, castro antigo, esqueletos e ossadas, pirâmides com ossadas, baú novo e baú velho",
+ "version": "1.28.0",
+ "sha256": "1612c3b6ad3ec16b1a72eca16ad2f30c46a1ee16544c41fc3230796c41d9a54c",
+ "notes": "1.28.0: experiência, mesa de encantamentos, encantamentos, livros encantados, bigorna, relíquias dos antigos, letra nova",
  "minShell": "1.9.4",
- "size": 1805793,
- "gz": 558415
+ "size": 1858386,
+ "gz": 580398
 }

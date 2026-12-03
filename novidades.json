@@ -1,5 +1,90 @@
 [
  {
+  "version": "1.28.0",
+  "date": "2026-12-03",
+  "title": "Magia e relíquias dos antigos",
+  "resumo": "Chegou a magia: experiência, mesa de encantamentos, estantes, livros encantados e bigorna. E nos baús velhos podem estar relíquias dos antigos — anéis e colares com poderes que mais ninguém sabe fazer.",
+  "categorias": [
+   {
+    "nome": "Experiência",
+    "itens": [
+     "Ao matar animais e criaturas hostis caem bolinhas verdes de experiência que vêm ter contigo. Por cima da barra de itens há uma barra verde com o teu nível.",
+     "Os animais dão pouca, as criaturas hostis mais, e as do Brasal e os chefes muito mais. Ao morrer perde-se a experiência."
+    ]
+   },
+   {
+    "nome": "Mesa de encantamentos",
+    "itens": [
+     "Faz-se na bancada de trabalho: livro em cima; rubi de magma, cristalite e rubi de magma no meio; três obsidianas em baixo. O livro faz-se com 3 papéis e 1 couro.",
+     "Bloco de basalto com as runas dos antigos a brilhar; por cima flutua um livro que se abre e folheia quando te aproximas.",
+     "Estantes de livros à volta (a 2 blocos, até 15) dão-lhe poder: saem runas das estantes para a mesa e os encantamentos ficam mais fortes.",
+     "Põe o item e essências de cristal (dos cristais rosa das grutas): aparecem 3 ofertas ao acaso, pagas com níveis de experiência e essências."
+    ]
+   },
+   {
+    "nome": "Encantamentos",
+    "itens": [
+     "Ferramentas: Eficiência I–V, Fortuna I–III, Toque de seda, Inquebrável I–III.",
+     "Armas: Afiado I–V, Chama I–II, Repulsão I–II, Saque I–III, Sabedoria I–III (mais experiência).",
+     "Armaduras: Proteção I–V, Proteção contra o fogo I–V, Queda leve I–V (botas), Respiração I–III (capacete), Espinhos I–III (peitoral).",
+     "Cana de pesca: Sorte do mar I–III, Isco I–III.",
+     "Os itens encantados têm um brilho azul a correr por eles, na mão, no inventário e no chão."
+    ]
+   },
+   {
+    "nome": "Livros encantados e bigorna",
+    "itens": [
+     "Um livro na mesa de encantamentos fica um livro encantado (azul). A bigorna (7 lingotes de ferro) junta-o a um item.",
+     "Dois encantamentos iguais do mesmo nível sobem um nível. A bigorna também repara dois itens iguais. Custa níveis de experiência."
+    ]
+   },
+   {
+    "nome": "Relíquias dos antigos",
+    "itens": [
+     "Anéis e colares que já ninguém sabe fazer: só se encontram nos baús velhos das estruturas (mais nos castros, pirâmides e templos do Brasal).",
+     "Novos espaços ao lado da armadura: colar e dois anéis. Vêem-se no boneco.",
+     "Anel da asa de andorinha: um segundo salto no ar. Anel do eco: vês o contorno das criaturas através das paredes. Anel do regresso: de mão vazia, clique direito num bloco do chão guarda o sítio; clique direito no ar leva-te lá.",
+     "Colar do sopro: aguentas muito mais debaixo de água. Coração de brasa: 8 s sem arder, depois recarrega. Olhos da lua: vês no escuro e na lua nova bates mais forte. Língua dos antigos: lês as pedras rúnicas. Pele de pedra: metade do dano dos ataques, mas metade da velocidade.",
+     "Pedras rúnicas nas estruturas guardam fragmentos da história dos antigos — só se leem com o colar da língua dos antigos.",
+     "Reparam-se na bigorna com ouro."
+    ]
+   },
+   {
+    "nome": "Melhorias",
+    "itens": [
+     "Letra nova (Monocraft): números e palavras mais fáceis de ler.",
+     "O menu principal mostra sempre a paisagem de dia."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Mesa de encantamentos com estantes",
+    "agora": "mesa.jpg"
+   },
+   {
+    "titulo": "A encantar",
+    "agora": "encantar.jpg"
+   },
+   {
+    "titulo": "Bigorna",
+    "agora": "bigorna.jpg"
+   },
+   {
+    "titulo": "Espaços das relíquias",
+    "agora": "reliquias.jpg"
+   },
+   {
+    "titulo": "Anel do eco",
+    "agora": "eco.jpg"
+   },
+   {
+    "titulo": "Pedra rúnica",
+    "agora": "runas.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.27.0",
   "date": "2026-12-03",
   "title": "Planalto calcário",
