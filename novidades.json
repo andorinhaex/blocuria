@@ -1,5 +1,30 @@
 [
  {
+  "version": "1.31.2",
+  "date": "2026-12-03",
+  "title": "Menu com fotografia de 360°",
+  "resumo": "O fundo do menu principal é agora uma fotografia de 360° de uma paisagem de dia, tirada no jogo, a rodar devagar.",
+  "categorias": [
+   {
+    "nome": "Menu principal",
+    "itens": [
+     "Já não se gera um mundo para o menu: aparece logo uma fotografia de 360° de dia, com relva, árvores e animais.",
+     "O menu abre mais depressa e o computador trabalha menos enquanto estás nele. Nunca aparece de noite."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "O menu",
+    "agora": "menu.jpg"
+   },
+   {
+    "titulo": "A fotografia de 360°",
+    "agora": "foto360.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.31.1",
   "date": "2026-12-03",
   "title": "Menu sempre de dia",

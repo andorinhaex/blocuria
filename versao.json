@@ -1,8 +1,8 @@
 {
- "version": "1.31.1",
- "sha256": "6f2904e2773d5d77d8c990433123ca06987254a1b791e5e09678ab8590d7745e",
- "notes": "Blocúria 1.31.1 — o fundo do menu principal aparece sempre de dia",
+ "version": "1.31.2",
+ "sha256": "5c670707b0fc3068ce93f1672de851535ebc8a3a0be1469c78fa8d84522e382c",
+ "notes": "Blocúria 1.31.2 — o menu principal mostra uma fotografia de 360° de dia",
  "minShell": "1.9.4",
- "size": 1933492,
- "gz": 620343
+ "size": 2633807,
+ "gz": 1123746
 }
