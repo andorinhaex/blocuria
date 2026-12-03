@@ -1,8 +1,8 @@
 {
- "version": "1.26.1",
- "sha256": "948375bccbd80cc66c936e0872cf0731d08b40a0a8fc964a45ebdb3d1572bade",
- "notes": "1.26.1: martelo e asas em 3D, novos controlos das asas, pêndulo na mão, lamparina decorativa",
+ "version": "1.27.0",
+ "sha256": "d9b1d7326d873878360400a9186b1f5dd1129abe770d2af786d69688d8e1ed7e",
+ "notes": "1.27.0: planalto calcário, castro antigo, esqueletos e ossadas, pirâmides com ossadas, baú novo e baú velho",
  "minShell": "1.9.4",
- "size": 1774162,
- "gz": 546730
+ "size": 1805793,
+ "gz": 558415
 }

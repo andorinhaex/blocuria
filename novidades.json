@@ -1,5 +1,74 @@
 [
  {
+  "version": "1.27.0",
+  "date": "2026-12-03",
+  "title": "Planalto calcário",
+  "resumo": "Um bioma novo com falésias de calcário e, lá em cima, castros antigos cheios de ossadas. As pirâmides também ganharam esqueletos, o baú foi desenhado de novo e as estruturas abandonadas têm agora um baú velho.",
+  "categorias": [
+   {
+    "nome": "Planalto calcário",
+    "itens": [
+     "Bioma novo nas zonas temperadas: o terreno sobe de repente em falésias de calcário a pique, com socalcos em cima e desfiladeiros que o cortam.",
+     "Blocos novos: calcário (com camadas), calcário britado e tijolos de calcário.",
+     "Para lá ir com as batotas ligadas: /bioma planalto."
+    ]
+   },
+   {
+    "nome": "Castro antigo",
+    "itens": [
+     "Só alguns planaltos o têm. Fica no cimo, rodeado por uma muralha redonda de pedra seca, com a entrada virada para um caminho de cascalho.",
+     "Lá dentro há casas redondas em ruína e um altar com um baú de tesouro (ouro, ferro, safira, mapa, bússola, armas e armaduras).",
+     "Há esqueletos sentados contra as paredes, um de bruços a fugir para a porta e ossos espalhados.",
+     "Com as batotas ligadas: /estrutura castro."
+    ]
+   },
+   {
+    "nome": "Esqueletos e ossadas",
+    "itens": [
+     "Esqueletos do tamanho do jogador em seis posições: sentado contra a parede, sentado com a cabeça no colo, deitado de costas, de bruços, encolhido de lado e meio enterrado. Cada um pode estar limpo ou antigo, com musgo.",
+     "Ossadas mais pequenas: caveira, ossos espalhados, pernas e bacia, metade de cima e esqueleto deitado.",
+     "Aparecem no castro e nas pirâmides. No criativo estão no inventário e ficam viradas para ti quando as pões."
+    ]
+   },
+   {
+    "nome": "Pirâmides",
+    "itens": [
+     "Agora há ossadas pelas salas: no corredor dos dardos, no salão, na galeria das agulhas, no fundo do fosso dos catos, no túmulo e na câmara esquecida."
+    ]
+   },
+   {
+    "nome": "Baús",
+    "itens": [
+     "O baú foi desenhado de novo: tábuas de carvalho, cintas de ferro com rebites e um fecho dourado.",
+     "Novo baú velho, de madeira gasta com rachas, musgo e ferro enferrujado. É o que se encontra nas estruturas abandonadas (castro, pirâmide, ruínas, torres, aldeias abandonadas, galeão, fortaleza, galerias e templos do Brasal). As vilas com aldeões continuam com o baú normal.",
+     "Nos mundos que já existem, as estruturas já geradas não mudam; o planalto e as estruturas novas aparecem nas zonas por explorar."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Castro antigo no planalto",
+    "agora": "castro.jpg"
+   },
+   {
+    "titulo": "Falésias de calcário",
+    "agora": "falesias.jpg"
+   },
+   {
+    "titulo": "Esqueleto numa casa do castro",
+    "agora": "castro_esqueleto.jpg"
+   },
+   {
+    "titulo": "Esqueletos na pirâmide",
+    "agora": "piramide.jpg"
+   },
+   {
+    "titulo": "Baú novo e baú velho",
+    "agora": "baus.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.26.1",
   "date": "2026-12-02",
   "title": "Martelo, asas e pêndulo melhorados",
