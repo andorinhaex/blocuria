@@ -1,5 +1,59 @@
 [
  {
+  "version": "1.31.0",
+  "date": "2026-12-03",
+  "title": "Ferramentas em 3D e noites perigosas",
+  "resumo": "Todas as ferramentas têm agora um modelo 3D robusto e maior na mão. As criaturas hostis voltam a aparecer à superfície de noite, as asas batem a sério e a armadura esconde o que sai para fora dela.",
+  "categorias": [
+   {
+    "nome": "Ferramentas em 3D",
+    "itens": [
+     "Espadas, picaretas, machados, pás e enxadas têm um modelo 3D novo, no estilo robusto: cabo grosso com aros de ferro, cabeças largas com rebites.",
+     "Cada material tem as suas cores (madeira, pedra, ferro, ouro, cristalite e ignite) e as ferramentas aparecem maiores na mão."
+    ]
+   },
+   {
+    "nome": "Criaturas de noite",
+    "itens": [
+     "Corrigido: à noite quase não apareciam criaturas hostis à superfície, porque as das grutas enchiam o limite. Agora a superfície tem o seu próprio limite e de noite voltam as sombras, as tecedeiras, os bolhosos e, no deserto, os ferrões."
+    ]
+   },
+   {
+    "nome": "Asas e boneco",
+    "itens": [
+     "As asas de brasa batem a sério quando voas, e o boneco fica parado em vez de mexer os braços e as pernas como se andasse.",
+     "Com armadura, o que sai para fora dela esconde-se: o capacete esconde chapéus e cabelo, o peitoral esconde mochila, capa, capuz e cachecol, e as calças escondem a saia.",
+     "No ecrã de personalizar, o boneco já não roda sozinho: só roda quando o arrastas."
+    ]
+   },
+   {
+    "nome": "Baús e correções",
+    "itens": [
+     "A cristalite só aparece nos baús da Grande pirâmide, e muito rara. Nos outros baús, a armadura de cristalite passou a ser de couro e as ferramentas de cristalite de ferro.",
+     "Corrigido: a fuligem do Brasal não tinha nome."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Ferramentas na mão",
+    "agora": "ferramentas.jpg"
+   },
+   {
+    "titulo": "Estilo robusto",
+    "agora": "robusto.jpg"
+   },
+   {
+    "titulo": "Asas a bater",
+    "agora": "asas.jpg"
+   },
+   {
+    "titulo": "A armadura esconde chapéus e mochilas",
+    "agora": "armadura.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.30.0",
   "date": "2026-12-03",
   "title": "Multijogador melhor",

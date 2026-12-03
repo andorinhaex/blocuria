@@ -1,8 +1,8 @@
 {
- "version": "1.30.0",
- "sha256": "c2443350671dc52588f8c2e13d9769d2e8740a445df30bcc9bdf6200a81f13bd",
- "notes": "Blocúria 1.30.0 — multijogador melhor: mundos da rede, recentes e favoritos, palavra-passe, expulsar e banir, erros claros, voltar a ligar sozinho; instalador novo 1.30.0",
+ "version": "1.31.0",
+ "sha256": "da83c395af0f729878191a7621a5a7322decc77d7c56f93bcb023ff363c9fd00",
+ "notes": "Blocúria 1.31.0 — ferramentas em 3D (robusto), criaturas hostis à noite à superfície, asas a bater, armadura esconde chapéus e mochilas, cristalite só na pirâmide",
  "minShell": "1.9.4",
- "size": 1889860,
- "gz": 591363
+ "size": 1900635,
+ "gz": 595413
 }
