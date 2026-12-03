@@ -1,5 +1,26 @@
 [
  {
+  "version": "1.31.1",
+  "date": "2026-12-03",
+  "title": "Menu sempre de dia",
+  "resumo": "O fundo do menu principal aparece sempre de dia.",
+  "categorias": [
+   {
+    "nome": "Correções",
+    "itens": [
+     "Enquanto a paisagem do menu carregava aparecia um fundo azul-escuro, como se fosse de noite. Agora aparece logo uma paisagem de dia.",
+     "Se ficou guardada uma imagem de noite, o jogo deita-a fora e usa a de dia, e já não guarda imagens escuras."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "O menu de dia",
+    "agora": "menu.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.31.0",
   "date": "2026-12-03",
   "title": "Ferramentas em 3D e noites perigosas",

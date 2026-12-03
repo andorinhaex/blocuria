@@ -1,8 +1,8 @@
 {
- "version": "1.31.0",
- "sha256": "da83c395af0f729878191a7621a5a7322decc77d7c56f93bcb023ff363c9fd00",
- "notes": "Blocúria 1.31.0 — ferramentas em 3D (robusto), criaturas hostis à noite à superfície, asas a bater, armadura esconde chapéus e mochilas, cristalite só na pirâmide",
+ "version": "1.31.1",
+ "sha256": "6f2904e2773d5d77d8c990433123ca06987254a1b791e5e09678ab8590d7745e",
+ "notes": "Blocúria 1.31.1 — o fundo do menu principal aparece sempre de dia",
  "minShell": "1.9.4",
- "size": 1900635,
- "gz": 595413
+ "size": 1933492,
+ "gz": 620343
 }
