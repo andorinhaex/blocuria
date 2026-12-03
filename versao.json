@@ -1,8 +1,8 @@
 {
- "version": "1.29.0",
- "sha256": "ce35226e1533dfbc457fc5de0f291daa0f40d8bbf78f4ea2f62c403210dba645",
- "notes": "1.29.0: personalização do boneco (cabelo, barba, rosto, roupa, padrões, calçado, fatos, acessórios)",
+ "version": "1.30.0",
+ "sha256": "c2443350671dc52588f8c2e13d9769d2e8740a445df30bcc9bdf6200a81f13bd",
+ "notes": "Blocúria 1.30.0 — multijogador melhor: mundos da rede, recentes e favoritos, palavra-passe, expulsar e banir, erros claros, voltar a ligar sozinho; instalador novo 1.30.0",
  "minShell": "1.9.4",
- "size": 1874232,
- "gz": 586370
+ "size": 1889860,
+ "gz": 591363
 }

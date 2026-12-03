@@ -1,5 +1,52 @@
 [
  {
+  "version": "1.30.0",
+  "date": "2026-12-03",
+  "title": "Multijogador melhor",
+  "resumo": "Ligar-se a um mundo ficou muito mais fácil: os mundos da rede aparecem sozinhos, há lista de recentes e favoritos, palavra-passe, expulsar e banir, mensagens de erro claras e o jogo volta a ligar sozinho se a ligação cair.",
+  "categorias": [
+   {
+    "nome": "Entrar num mundo",
+    "itens": [
+     "Os mundos abertos na tua rede aparecem sozinhos na lista, com o nome, o anfitrião, quantos estão a jogar e se têm palavra-passe. Basta clicar para entrar.",
+     "Os mundos onde já entraste ficam nos recentes, com uma bolinha verde se estiverem abertos agora. A ★ põe-nos nos favoritos e o ✕ tira-os da lista.",
+     "Uma barra mostra quanto do mundo já chegou. O mundo vem comprimido, por isso chega mais depressa."
+    ]
+   },
+   {
+    "nome": "Quando algo corre mal",
+    "itens": [
+     "Mensagens claras a explicar o problema: endereço sem resposta, firewall a bloquear, palavra-passe errada, versões diferentes do jogo (e quem tem de atualizar).",
+     "Se a ligação cair, o jogo tenta voltar a entrar sozinho e voltas ao mesmo sítio, com o teu inventário."
+    ]
+   },
+   {
+    "nome": "Para o anfitrião",
+    "itens": [
+     "Palavra-passe opcional ao abrir o mundo à rede.",
+     "Painel com os endereços, o estado da firewall do Windows e um botão para autorizar o Blocúria.",
+     "Lista de jogadores com Expulsar e Banir. Os banidos ficam guardados no mundo e podem ser desbanidos. Comandos /expulsar, /banir e /desbanir."
+    ]
+   },
+   {
+    "nome": "Instalador novo",
+    "itens": [
+     "Para os mundos aparecerem sozinhos, ver se os recentes estão abertos e autorizar a firewall, instala uma vez o instalador novo (1.30.0) do site. Ele já cria a autorização na firewall. Sem ele continua tudo a funcionar escrevendo o endereço."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Entrar num mundo",
+    "agora": "entrar.jpg"
+   },
+   {
+    "titulo": "Painel do anfitrião",
+    "agora": "anfitriao.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.29.0",
   "date": "2026-12-03",
   "title": "Personalizar o boneco",
