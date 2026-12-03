@@ -1,5 +1,60 @@
 [
  {
+  "version": "1.29.0",
+  "date": "2026-12-03",
+  "title": "Personalizar o boneco",
+  "resumo": "Muitas mais opções para o teu boneco: cortes de cabelo, barbas, rosto, roupa, padrões, calçado, fatos completos e acessórios — organizados em separadores.",
+  "categorias": [
+   {
+    "nome": "Cabelo e rosto",
+    "itens": [
+     "12 cortes de cabelo: curto, comprido, rabo-de-cavalo, tranças, coque, encaracolado, moicano, franja, puxado para trás, espetado, rapado e careca.",
+     "Barba e bigode: barba curta, barba comprida, bigode, bigode e pera, patilhas.",
+     "Olhos (normais, grandes, semicerrados, redondos), sobrancelhas, sardas, bochechas coradas, cicatriz e óculos."
+    ]
+   },
+   {
+    "nome": "Roupa",
+    "itens": [
+     "Parte de cima: t-shirt, manga comprida, camisa, com capuz, casaco aberto, colete e de alças — com segunda cor.",
+     "Padrões: às riscas, aos quadrados, ou com um desenho ao peito (andorinha, estrela, coração, bloco).",
+     "Parte de baixo: calças, calções, ganga rasgada, com bolsos, saia e às riscas. Calçado: sapatos, sapatilhas, botas altas, sandálias ou descalço."
+    ]
+   },
+   {
+    "nome": "Fatos completos",
+    "itens": [
+     "Mineiro, explorador, sábio dos antigos, pirata, agricultor, fato e gravata, e pescador — cada um com as suas peças (capacete com lanterna, chapéus, mochila, manto…)."
+    ]
+   },
+   {
+    "nome": "Acessórios",
+    "itens": [
+     "Boné, gorro, chapéu de palha, bandana, cachecol, capa e mochila, na cor que quiseres.",
+     "Novo botão \"Ao acaso\" para criar um boneco aleatório. O braço em primeira pessoa acompanha a roupa escolhida."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "O ecrã de personalizar",
+    "agora": "ecra.jpg"
+   },
+   {
+    "titulo": "Cortes de cabelo",
+    "agora": "cabelo.jpg"
+   },
+   {
+    "titulo": "Fatos completos",
+    "agora": "fatos.jpg"
+   },
+   {
+    "titulo": "Acessórios",
+    "agora": "acessorios.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.28.0",
   "date": "2026-12-03",
   "title": "Magia e relíquias dos antigos",

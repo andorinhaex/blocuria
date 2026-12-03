@@ -1,8 +1,8 @@
 {
- "version": "1.28.0",
- "sha256": "1612c3b6ad3ec16b1a72eca16ad2f30c46a1ee16544c41fc3230796c41d9a54c",
- "notes": "1.28.0: experiência, mesa de encantamentos, encantamentos, livros encantados, bigorna, relíquias dos antigos, letra nova",
+ "version": "1.29.0",
+ "sha256": "ce35226e1533dfbc457fc5de0f291daa0f40d8bbf78f4ea2f62c403210dba645",
+ "notes": "1.29.0: personalização do boneco (cabelo, barba, rosto, roupa, padrões, calçado, fatos, acessórios)",
  "minShell": "1.9.4",
- "size": 1858386,
- "gz": 580398
+ "size": 1874232,
+ "gz": 586370
 }
