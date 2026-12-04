@@ -1,8 +1,8 @@
 {
- "version": "1.31.2",
- "sha256": "5c670707b0fc3068ce93f1672de851535ebc8a3a0be1469c78fa8d84522e382c",
- "notes": "Blocúria 1.31.2 — o menu principal mostra uma fotografia de 360° de dia",
+ "version": "1.32.0",
+ "sha256": "13204a4a3f85fd99838cf2a026e890f510d59f956eb49cdd52f3054c136cc55a",
+ "notes": "Blocúria 1.32.0 — armaduras novas de cristalite (elmo de bico, cavaleiro pesado) e ignite (fornalha); correções do inventário",
  "minShell": "1.9.4",
- "size": 2633807,
- "gz": 1123746
+ "size": 2655108,
+ "gz": 1129848
 }

@@ -1,5 +1,39 @@
 [
  {
+  "version": "1.32.0",
+  "date": "2026-12-04",
+  "title": "Armaduras novas de cristalite e ignite",
+  "resumo": "A armadura de cristalite e a de ignite têm modelos novos e mais detalhados, e o inventário ficou mais limpo.",
+  "categorias": [
+   {
+    "nome": "Armaduras novas",
+    "itens": [
+     "Cristalite: um capacete novo, o elmo de bico, com aresta no cimo, viseira em bico com respiradouros e gemas nos lados.",
+     "Cristalite: armadura de cavaleiro pesado, com peito de aresta ao meio, ombreiras redondas com rebordo, abas nas cotoveleiras e joelheiras, e cota de malha por baixo.",
+     "Ignite: a armadura da fornalha, com uma grelha a brilhar no elmo e no peito, chaminés nos ombros e brasas nos joelhos e nas botas."
+    ]
+   },
+   {
+    "nome": "Inventário",
+    "itens": [
+     "Corrigido: ao passar o rato por cima dos espaços da bússola, do relógio, do colar e dos anéis, o desenho-guia repetia-se pelas bordas.",
+     "O número de itens de cada espaço é sempre branco, também no inventário.",
+     "O item que levas agarrado com o rato já não tem um quadrado cinzento à volta."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "As armaduras novas",
+    "agora": "armaduras.jpg"
+   },
+   {
+    "titulo": "O inventário",
+    "agora": "inventario.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.31.2",
   "date": "2026-12-03",
   "title": "Menu com fotografia de 360°",
