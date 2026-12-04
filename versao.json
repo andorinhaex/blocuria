@@ -1,8 +1,9 @@
 {
- "version": "1.34.0",
- "sha256": "586ad3a1a2ba3676798bd65fdff44ad509453065f1991cb929fadedfa09b8db9",
- "notes": "1.34.0: definições do mundo (dificuldade, tipos de mundo, estruturas, baú bónus, regras do jogo)",
- "minShell": "1.9.4",
- "size": 2707194,
- "gz": 1147836
+ "version": "1.34.1",
+ "sha256": "0e6830da481a090c6c9b595f52867aba70b6ea4082b8b7bcf803d8a9c1d09e0a",
+ "notes": "1.34.1: atualizações com assinatura digital (precisa do instalador novo, só uma vez)",
+ "minShell": "1.34.1",
+ "sig": "vAv1hIokh0SpVRjg05Qzix3CNBsbXLwIKHKOcip9TNNFGdrc1p0A6C1kh54MmJdOZ/7bKYHccRhhDVqNRdEcDQ==",
+ "size": 2708158,
+ "gz": 1148130
 }

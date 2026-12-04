@@ -1,5 +1,23 @@
 [
  {
+  "version": "1.34.1",
+  "date": "2026-12-04",
+  "title": "Atualizações assinadas",
+  "resumo": "As atualizações passam a ter uma assinatura digital do Andorinha. O jogo só instala versões com essa assinatura, por isso ninguém consegue fazer chegar aos jogadores uma versão alterada. Esta versão precisa do instalador novo (só uma vez).",
+  "categorias": [
+   {
+    "nome": "Segurança",
+    "itens": [
+     "Cada versão nova é assinada com uma chave secreta que só o Andorinha tem (nunca fica no GitHub).",
+     "Antes de instalar, o jogo confirma a assinatura e confirma que o ficheiro descarregado é exatamente o que foi assinado. Se alguma coisa não bater certo, a atualização é recusada e não se instala nada.",
+     "Uma versão sem assinatura nem chega a aparecer como atualização.",
+     "É preciso instalar o instalador novo uma vez (os mundos ficam todos guardados). Depois disso as atualizações voltam a ser pelo botão, como antes."
+    ]
+   }
+  ],
+  "fotos": []
+ },
+ {
   "version": "1.34.0",
   "date": "2026-12-04",
   "title": "Definições do mundo",
