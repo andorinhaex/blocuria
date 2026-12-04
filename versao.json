@@ -1,8 +1,8 @@
 {
- "version": "1.32.0",
- "sha256": "13204a4a3f85fd99838cf2a026e890f510d59f956eb49cdd52f3054c136cc55a",
- "notes": "Blocúria 1.32.0 — armaduras novas de cristalite (elmo de bico, cavaleiro pesado) e ignite (fornalha); correções do inventário",
+ "version": "1.33.0",
+ "sha256": "3be78281fcd67776262c94d4291449f1b4c2d939a533509966e4bb751a979e82",
+ "notes": "Blocúria 1.33.0 — 7 animais e 7 criaturas hostis novas, mão a segurar os itens, braço com a cor da pele, animais ativos em todo o alcance",
  "minShell": "1.9.4",
- "size": 2655108,
- "gz": 1129848
+ "size": 2689784,
+ "gz": 1141166
 }

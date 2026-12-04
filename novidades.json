@@ -1,5 +1,66 @@
 [
  {
+  "version": "1.33.0",
+  "date": "2026-12-04",
+  "title": "Animais e criaturas novas",
+  "resumo": "Sete animais novos e sete criaturas hostis novas, com modelos detalhados e animações próprias. A mão do boneco segura os itens, o braço tem a cor da pele e os animais mexem-se em todo o alcance de visão.",
+  "categorias": [
+   {
+    "nome": "Animais novos",
+    "itens": [
+     "Texugo (florestas e taiga), lince (florestas e savana, foge de ti), cegonha (planícies e pântanos), tartaruga (na areia junto à água), burro (planícies), polvo (no fundo do mar) e ouriço (pequenino, nas florestas).",
+     "Cada um tem as suas animações: o texugo fareja o chão, a cegonha bate o bico, o burro pasta, a tartaruga esconde a cabeça, os braços do polvo ondulam.",
+     "O polvo larga tinta (corante preto); o burro e o texugo largam couro; o lince larga pele; a cegonha larga penas."
+    ]
+   },
+   {
+    "nome": "Criaturas hostis novas",
+    "itens": [
+     "Mineiro antigo: esqueleto dos antigos com capacete, lanterna e picareta, nas grutas fundas.",
+     "Golem de calcário: com partes de ferro enferrujado e um núcleo a brilhar; só aparece perto do castro e não se afasta dele. Larga calcário e ferro.",
+     "Lodoso: monte de lama dos pântanos, de noite; a lama dele abranda-te.",
+     "Corvo sombrio: em bandos, de noite, mergulha a bicar.",
+     "Lobisomem: só nas noites de lua cheia, e vai-se embora de manhã. De vez em quando uiva para a lua.",
+     "Escaravelho das pirâmides: só dentro da Grande pirâmide. Larga ouro.",
+     "Um dos esquecidos: morto-vivo dos antigos, meio esqueleto, de olhos azuis; só nas ruínas e nas torres. Arde ao sol.",
+     "Todos têm miniatura no modo criativo."
+    ]
+   },
+   {
+    "nome": "Mão e braço",
+    "itens": [
+     "A mão do boneco aparece a segurar os itens, com o punho no sítio certo: no cabo das ferramentas, no punho da espada, por baixo dos blocos.",
+     "As ferramentas ficam com o mesmo ângulo e posição da espada.",
+     "Corrigido: o braço ficava da cor da roupa com mangas compridas ou com fatos. Agora a mão tem sempre a cor da pele e a manga a cor da roupa."
+    ]
+   },
+   {
+    "nome": "Correções",
+    "itens": [
+     "Os animais já não ficam parados à distância: mexem-se em todo o alcance de renderização."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "Os animais novos",
+    "agora": "animais.jpg"
+   },
+   {
+    "titulo": "As criaturas hostis novas",
+    "agora": "hostis.jpg"
+   },
+   {
+    "titulo": "A mão a segurar as ferramentas",
+    "agora": "mao.jpg"
+   },
+   {
+    "titulo": "O braço com a cor da pele",
+    "agora": "braco.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.32.0",
   "date": "2026-12-04",
   "title": "Armaduras novas de cristalite e ignite",
