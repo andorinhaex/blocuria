@@ -1,8 +1,8 @@
 {
- "version": "1.33.0",
- "sha256": "3be78281fcd67776262c94d4291449f1b4c2d939a533509966e4bb751a979e82",
- "notes": "Blocúria 1.33.0 — 7 animais e 7 criaturas hostis novas, mão a segurar os itens, braço com a cor da pele, animais ativos em todo o alcance",
+ "version": "1.34.0",
+ "sha256": "586ad3a1a2ba3676798bd65fdff44ad509453065f1991cb929fadedfa09b8db9",
+ "notes": "1.34.0: definições do mundo (dificuldade, tipos de mundo, estruturas, baú bónus, regras do jogo)",
  "minShell": "1.9.4",
- "size": 2689784,
- "gz": 1141166
+ "size": 2707194,
+ "gz": 1147836
 }

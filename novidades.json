@@ -1,5 +1,68 @@
 [
  {
+  "version": "1.34.0",
+  "date": "2026-12-04",
+  "title": "Definições do mundo",
+  "resumo": "Ao criar um mundo pode escolher a dificuldade, o tipo de mundo (normal, plano, amplificado, biomas grandes, arquipélago ou um só bioma), se há estruturas, um baú bónus e as regras do jogo, como no Minecraft.",
+  "categorias": [
+   {
+    "nome": "Criar novo mundo",
+    "itens": [
+     "O ecrã tem agora três separadores: Jogo, Mundo e Regras. Cada opção tem uma frase a explicar o que faz.",
+     "No separador Mundo há um mapa visto de cima que mostra como vai ser o terreno, e muda logo ao trocar a semente ou o tipo de mundo.",
+     "A lista de mundos mostra a dificuldade e o tipo de cada mundo."
+    ]
+   },
+   {
+    "nome": "Dificuldade",
+    "itens": [
+     "Pacífico: sem criaturas hostis (os chefes continuam lá), a fome não desce e a vida volta sozinha.",
+     "Fácil: as criaturas fazem metade do dano e a fome nunca deixa menos de 5 corações.",
+     "Normal: como até agora.",
+     "Difícil: as criaturas fazem mais 50% de dano e a fome pode matar."
+    ]
+   },
+   {
+    "nome": "Tipos de mundo",
+    "itens": [
+     "Normal: o mundo de sempre (os mundos antigos continuam iguais).",
+     "Plano: só relva, terra e pedra, sem grutas, minérios nem árvores. Ótimo para construir.",
+     "Amplificado: montanhas enormes, colinas altas e vales fundos.",
+     "Biomas grandes: cada bioma é 4 vezes maior.",
+     "Arquipélago: quase tudo é mar, com ilhas de vários tamanhos.",
+     "Um só bioma: o mundo inteiro é o bioma que escolher.",
+     "Gerar estruturas: pode desligar as vilas, ruínas, castro, pirâmide, galerias e fortalezas (o Brasal mantém sempre os templos dos chefes).",
+     "Baú bónus: um baú ao lado do início com ferramentas de madeira, comida e madeira, com tochas à volta."
+    ]
+   },
+   {
+    "nome": "Regras do jogo",
+    "itens": [
+     "Manter o inventário ao morrer (também guarda a experiência), ciclo do dia e da noite, mudanças de tempo, criaturas hostis, animais, o fogo alastra, regeneração natural e dano de queda.",
+     "Com as batotas ligadas pode mudá-las depois com /regra e /dificuldade. Em multijogador só o anfitrião as muda, e os outros jogadores recebem-nas logo."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "O separador Jogo",
+    "agora": "ecra.jpg"
+   },
+   {
+    "titulo": "O separador Mundo, com o mapa",
+    "agora": "mundo.jpg"
+   },
+   {
+    "titulo": "Os tipos de mundo",
+    "agora": "tipos.jpg"
+   },
+   {
+    "titulo": "As regras do jogo",
+    "agora": "regras.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.33.0",
   "date": "2026-12-04",
   "title": "Animais e criaturas novas",
