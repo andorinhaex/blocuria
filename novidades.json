@@ -1,5 +1,99 @@
 [
  {
+  "version": "1.36.0",
+  "date": "2026-12-05",
+  "title": "Selva cerrada, animais a dormir, corvos, abutres e o /tp",
+  "resumo": "A selva ficou muito mais cerrada, sobretudo à volta da pirâmide e dos templos. Os animais novos já dormem de noite, cada um à sua maneira. Os corvos e os abutres passam a ter vida própria: só vêm atrás de ti quando é a hora deles. Há um /tp para ires ter com os outros jogadores, o templo pequeno da selva tem a escadaria inteira e entradas à vista, e a pirâmide deixou de pesar ao jogo lá dentro.",
+  "categorias": [
+   {
+    "nome": "Selva mais cerrada",
+    "itens": [
+     "Muito mais árvores na selva: mais árvores gigantes, árvores pequenas bem mais juntas (agora também junto às fronteiras dos chunks, sem copas cortadas), mais arbustos e fetos.",
+     "À volta da pirâmide da serpente e dos templos pequenos a selva vem até à beira da rampa, com árvores gigantes, árvores pequenas e arbustos; fica só livre o caminho da frente até à escadaria e às portas.",
+     "Aparece nos sítios da selva que ainda não tinham sido explorados."
+    ]
+   },
+   {
+    "nome": "Os animais novos dormem",
+    "itens": [
+     "De noite, como os outros animais, procuram abrigo (debaixo das árvores, numa entrada de gruta), deitam-se, fecham os olhos e respiram devagar. Acordam de manhã, cada um à sua hora, ou se levarem uma pancada ou se assustarem.",
+     "Texugo: deitado de barriga, com o focinho pousado nas patas da frente.",
+     "Lince: enrolado como um gato, com a cabeça virada para trás e a cauda à volta.",
+     "Cegonha: de pé numa perna só, com o pescoço encolhido e o bico enfiado nas penas. Ao anoitecer, se estiver a voar, vai pousar.",
+     "Tartaruga: recolhe a cabeça e as patas para dentro da carapaça.",
+     "Burro: deita-se com as pernas dobradas, o pescoço em baixo e as orelhas para trás.",
+     "Polvo: desce até ao fundo e fica lá pousado, com os braços enrolados à volta do corpo.",
+     "Ouriço: enrola-se numa bola de picos.",
+     "Andorinha: procura um ramo de árvore, eriça as penas e dorme com a cabeça virada para trás."
+    ]
+   },
+   {
+    "nome": "Corvos e abutres",
+    "itens": [
+     "O corvo sombrio só anda às voltas à tua volta (e ataca) de noite. De dia anda por aí de um lado para o outro, como as andorinhas.",
+     "O abutre só vem rondar e descer sobre ti quando tens metade da vida ou metade da fome (ou menos). No resto do tempo plana longe, ou pousa no chão com as asas fechadas e anda um bocado; levanta voo se te aproximas, se lhe bates ou quando ficas fraco."
+    ]
+   },
+   {
+    "nome": "Comandos",
+    "itens": [
+     "/tp nome: vai ter com outro jogador que está no mesmo mundo (e na mesma dimensão). Ao escrever /tp aparecem logo os nomes dos jogadores como sugestão."
+    ]
+   },
+   {
+    "nome": "Templo pequeno da selva",
+    "itens": [
+     "A escadaria chega mesmo lá acima: já não acaba antes do cimo.",
+     "Duas entradas novas na frente, uma de cada lado da escadaria, com moldura de pedra trabalhada, lintel de jade, cabeças de serpente, tochas e um caminho até à porta. Dão para as salas de baixo."
+    ]
+   },
+   {
+    "nome": "Itens na mão",
+    "itens": [
+     "As lâminas das espadas são mais compridas, e a espada de obsidiana também.",
+     "As miniaturas das criaturas (para invocar) ficam em cima da palma da mão e já não lá dentro."
+    ]
+   },
+   {
+    "nome": "Desempenho",
+    "itens": [
+     "Dentro da pirâmide (e de outras construções em cima do chão) o jogo já não passa para o modo das grutas. Antes, ao andar pelas salas de baixo, o jogo refazia o mundo todo à volta várias vezes e as imagens por segundo caíam muito.",
+     "As copas das árvores desenham menos faces escondidas: dentro das copas grandes e, a partir do segundo chunk, entre folhas. Assim a selva mais cerrada não pesa tanto."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "A pirâmide no meio da selva",
+    "agora": "piramide.jpg"
+   },
+   {
+    "titulo": "A selva cerrada à volta da pirâmide",
+    "agora": "selva.jpg"
+   },
+   {
+    "titulo": "O templo pequeno, com as entradas novas",
+    "agora": "templo.jpg"
+   },
+   {
+    "titulo": "Os animais novos a dormir",
+    "agora": "dormir.jpg"
+   },
+   {
+    "titulo": "O abutre pousado",
+    "agora": "abutre.jpg"
+   },
+   {
+    "titulo": "A espada de obsidiana mais comprida",
+    "agora": "espada.jpg"
+   },
+   {
+    "titulo": "Uma miniatura na palma da mão",
+    "agora": "miniatura.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.35.1",
   "date": "2026-12-05",
   "title": "Correções da selva, dos oceanos e das ferramentas",

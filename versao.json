@@ -1,9 +1,9 @@
 {
- "version": "1.35.1",
- "sha256": "1ee8531d084d69ea1f70165d51036f67b9da2e0c99654ab8dc9afc27ccce275e",
- "notes": "1.35.1: correções (templo da selva maior com cripta, cegonha voa, polvo na água, encantamentos, ferramentas na mão, oceano, lixo do criativo)",
+ "version": "1.36.0",
+ "sha256": "67c417f3f9b0c14c54a0cff6bf1e0a239a49818b0c6dd2297df82b2fefc72506",
+ "notes": "1.36.0: selva cerrada, animais novos a dormir, corvos e abutres, /tp nome, templo da selva com escadaria inteira e entradas, espadas mais compridas, pirâmide mais leve",
  "minShell": "1.34.1",
- "sig": "FAxLNObzhXsZsUZxR1WgbbAgz2NACSJGR7vpU6r0V+7qWbEOdNVFsDWXxyUBN9JXH+ROqqAseWdGmtByo65tDA==",
- "size": 2794421,
- "gz": 1178113
+ "sig": "FHwA6iL9I4G9zgqyUg/09qC9f0Kjoie9dw7MUyb47nZug796vv3hcWNM/lsqWO68Rv2C4qCSEgGIhUFMBtYHBA==",
+ "size": 2811410,
+ "gz": 1184312
 }
