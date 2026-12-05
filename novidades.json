@@ -1,5 +1,118 @@
 [
  {
+  "version": "1.35.0",
+  "date": "2026-12-04",
+  "title": "A selva, os templos astecas e os oceanos",
+  "resumo": "Um bioma novo, a selva, com árvores gigantes e templos astecas cheios de desafios, guardados por zombies astecas. Os oceanos passam a ser grandes e profundos, com recifes de coral, algas e icebergues, e as fronteiras entre biomas ficam suaves. Tudo isto aparece nos mundos novos.",
+  "categorias": [
+   {
+    "nome": "Selva",
+    "itens": [
+     "Bioma novo nas zonas quentes e húmidas, com relevo ondulado.",
+     "Árvores gigantes (tronco de 2x2 com 16 a 26 blocos de altura), com raízes, ramos e copas enormes cheias de trepadeiras penduradas.",
+     "Árvores da selva mais pequenas, arbustos, fetos, erva e melancias.",
+     "Blocos novos: tronco, folhas e relva da selva, trepadeira e feto. O tronco da selva dá tábuas."
+    ]
+   },
+   {
+    "nome": "Pirâmide da serpente",
+    "itens": [
+     "Grande pirâmide asteca (rara): cinco plataformas com faixas de greca e relevos da serpente, do sol, do jaguar e da águia, e cantos de jade.",
+     "Escadaria monumental com balaustradas que acabam em cabeças de serpente emplumada, e dois santuários no cimo.",
+     "Salão do jaguar: pisar o centro acorda os guardiões.",
+     "Corredor dos espetos: o chão desfaz-se por cima de um fosso de espetos.",
+     "Cenote: uma sala inundada e uma passagem debaixo de água até uma gruta escondida. Leva fôlego.",
+     "Poço da chuva: do santuário azul, no cimo, desce-se a nadar.",
+     "O enigma do calendário: as quatro pedras estão em quatro salas diferentes e cada sala tem uma inscrição com a posição de um dos sinais. Acendendo-as pela ordem certa, abre-se a porta de jade da Câmara do sol.",
+     "Conquista nova: Calendário do sol."
+    ]
+   },
+   {
+    "nome": "Templos pequenos da selva",
+    "itens": [
+     "Templo do cenote: um poço leva a um lago subterrâneo com os baús no fundo.",
+     "Templo das armadilhas: chão falso por cima de espetos, dardos e um enigma de três pedras.",
+     "Observatório: uma torre redonda com uma subida aos saltos até ao baú no cimo."
+    ]
+   },
+   {
+    "nome": "Zombie asteca",
+    "itens": [
+     "Guerreiro morto-vivo dos templos da selva, de olhos azuis como todos os mortos-vivos dos antigos, com penacho de penas de quetzal, armadura de algodão rasgada, capa com pintas de jaguar, colar de jade, escudo e espada de obsidiana.",
+     "Animações próprias: arrasta a perna do osso, levanta o escudo para se proteger, puxa a espada para trás do ombro quando está zangado e desce-a com força no golpe; recua quando leva uma pancada.",
+     "Aparece nas salas escuras dos templos e guarda os tesouros. Arde ao sol. Larga penas, fio, lascas de obsidiana e, às vezes, a própria arma, jade ou ouro."
+    ]
+   },
+   {
+    "nome": "Espada de obsidiana e lascas",
+    "itens": [
+     "Espada de obsidiana (o maquahuitl dos guerreiros astecas): lâmina larga de madeira com lascas de obsidiana dos dois lados, em 3D na mão, no chão e no ícone. Dano 7. O zombie asteca às vezes larga-a.",
+     "Lascas de obsidiana: põe um bloco de obsidiana na bancada de fundição pesada e sai com 4 lascas (uma espada de obsidiana gasta dá 3).",
+     "Também se faz na bancada de trabalho: 4 lascas, 2 tábuas e 1 pau."
+    ]
+   },
+   {
+    "nome": "Burro novo",
+    "itens": [
+     "Modelo novo, feito de raiz: corpo em barril, cabeça grande com focinho claro, orelhas compridas, crina de pé, risca no lombo e cruz nos ombros.",
+     "Nasce cinzento ou castanho (como o burro de Miranda, com pelo comprido aos tufos).",
+     "Doma-se com cenouras, maçãs ou trigo e monta-se com uma sela. Com a sela fica com manta às riscas, alforges de couro, estribos e cabresto.",
+     "Pasta a baixar o pescoço todo, mexe as orelhas cada uma para seu lado e abana a cauda."
+    ]
+   },
+   {
+    "nome": "Comandos",
+    "itens": [
+     "Ao escrever um comando aparece a cinzento, dentro da caixa, o que se pode escrever a seguir (por exemplo \"/tp ‹x› ‹y› ‹z›\" ou o resto do nome de uma estrutura). A seta para a direita ou o Tab aceita.",
+     "Por cima da caixa, a parte do comando que se está a escrever fica destacada.",
+     "/estrutura piramide_selva e /estrutura templo_selva levam-te para a frente da escadaria."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "A selva",
+    "agora": "selva.jpg"
+   },
+   {
+    "titulo": "A pirâmide da serpente",
+    "agora": "escadaria.jpg"
+   },
+   {
+    "titulo": "Dentro da pirâmide",
+    "agora": "piramide.jpg"
+   },
+   {
+    "titulo": "Os zombies astecas no Salão do jaguar",
+    "agora": "zombies.jpg"
+   },
+   {
+    "titulo": "Os templos pequenos",
+    "agora": "templos.jpg"
+   },
+   {
+    "titulo": "A espada de obsidiana",
+    "agora": "espada.jpg"
+   },
+   {
+    "titulo": "O burro: cinzento, castanho e com a sela",
+    "agora": "burro.jpg"
+   },
+   {
+    "titulo": "As sugestões ao escrever um comando",
+    "agora": "comandos.jpg"
+   },
+   {
+    "titulo": "Os oceanos",
+    "agora": "oceanos.jpg"
+   },
+   {
+    "titulo": "O mapa: oceanos, selva e fronteiras suaves",
+    "agora": "mapa.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.34.1",
   "date": "2026-12-04",
   "title": "Atualizações assinadas",
