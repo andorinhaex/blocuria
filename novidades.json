@@ -1,5 +1,91 @@
 [
  {
+  "version": "1.35.1",
+  "date": "2026-12-05",
+  "title": "Correções da selva, dos oceanos e das ferramentas",
+  "resumo": "Uma ronda de correções: o templo pequeno da selva ficou muito maior e com cripta, a cegonha voa quando quer, o polvo já não sai da água, os encantamentos ficaram mais justos e as ferramentas na mão estão maiores e com um golpe de cima para baixo. O fundo do oceano já não desaparece e o criativo tem caixote do lixo.",
+  "categorias": [
+   {
+    "nome": "Templo pequeno da selva",
+    "itens": [
+     "Muito maior: assenta agora num embasamento de dois patamares, com uma escadaria larga de balaustradas e cabeças de serpente.",
+     "Salas novas ao nível do chão: a sala das ossadas, a galeria dos dardos (com placas no chão), o átrio dos relevos e a sala do altar.",
+     "Por baixo, a cripta do sacerdote do jaguar: nichos com ossadas, o sarcófago de jade com o baú das oferendas, e uma placa que acorda os guardiões.",
+     "Ossadas espalhadas por todo o templo. Os interiores do cenote, das armadilhas e do observatório continuam lá em cima."
+    ]
+   },
+   {
+    "nome": "Criaturas",
+    "itens": [
+     "A cegonha decide sozinha quando anda e quando voa: levanta voo de vez em quando (ou quando se assusta), sobe às voltas, plana em círculos largos com as asas abertas e as pernas para trás, e volta a pousar. Nunca pousa na água.",
+     "O polvo já não sai da água: nada para cima e para baixo, vira-se quando chega à margem e tem uma animação própria a nadar.",
+     "O lobisomem anda bem mais devagar quando não está a perseguir ninguém.",
+     "Na lua cheia, os olhos do zombie asteca, do mineiro antigo e do esquecido ficam vermelhos (e já não as pernas)."
+    ]
+   },
+   {
+    "nome": "Encantamentos",
+    "itens": [
+     "Cada item só se encanta uma vez. A mesa avisa quando o item já está encantado.",
+     "Vir com vários encantamentos de uma vez é agora raro (com 15 estantes: dois encantamentos cerca de 1 em 4 vezes, três muito raramente).",
+     "O ícone da mesa de encantar corresponde ao bloco.",
+     "O brilho dos itens encantados ficou mais suave e bonito, na mão e no inventário."
+    ]
+   },
+   {
+    "nome": "Itens na mão",
+    "itens": [
+     "As ferramentas e as espadas estão maiores na mão e já não ficam enterradas dentro do punho.",
+     "A espada de obsidiana ficou mais comprida e esguia.",
+     "Os itens chatos (comida, materiais) estão mais à vista.",
+     "Ao bater com um item na mão, o braço desce de cima para baixo a partir do ombro, sem se descolar do corpo."
+    ]
+   },
+   {
+    "nome": "Mundo",
+    "itens": [
+     "O fundo do oceano já não fica invisível quando se sai da água e se olha lá para baixo.",
+     "As algas estão mesmo dentro da água (ficam com a cor e a luz de quem está debaixo de água).",
+     "Nos mundos novos, as galerias abandonadas já não aparecem debaixo do mar nem a furar o fundo do oceano.",
+     "Ruínas de portais: já não há blocos a flutuar no ar."
+    ]
+   },
+   {
+    "nome": "Modo criativo",
+    "itens": [
+     "Caixote do lixo no inventário: larga-se lá o item agarrado e desaparece.",
+     "A tecla Delete apaga o item que está por baixo do rato."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "O templo pequeno da selva, agora maior",
+    "agora": "templo.jpg"
+   },
+   {
+    "titulo": "A cripta do sacerdote do jaguar",
+    "agora": "cripta.jpg"
+   },
+   {
+    "titulo": "A cegonha a voar",
+    "agora": "cegonha.jpg"
+   },
+   {
+    "titulo": "Olhos vermelhos na lua cheia",
+    "agora": "olhos.jpg"
+   },
+   {
+    "titulo": "O fundo do oceano visto de cima",
+    "agora": "oceano.jpg"
+   },
+   {
+    "titulo": "O caixote do lixo do criativo",
+    "agora": "lixo.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.35.0",
   "date": "2026-12-04",
   "title": "A selva, os templos astecas e os oceanos",

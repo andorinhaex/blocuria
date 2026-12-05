@@ -1,9 +1,9 @@
 {
- "version": "1.35.0",
- "sha256": "a9e9da50848ae1d8a2850a4c8cae062598c927f3467e780f2d7b8ff1fc721dec",
- "notes": "1.35.0: selva, pirâmide da serpente e templos astecas, zombie asteca, espada de obsidiana, oceanos, fronteiras suaves, burro novo, sugestões nos comandos",
+ "version": "1.35.1",
+ "sha256": "1ee8531d084d69ea1f70165d51036f67b9da2e0c99654ab8dc9afc27ccce275e",
+ "notes": "1.35.1: correções (templo da selva maior com cripta, cegonha voa, polvo na água, encantamentos, ferramentas na mão, oceano, lixo do criativo)",
  "minShell": "1.34.1",
- "sig": "uK2Fup5bItr1UoZOhyolUH+lP2aP5qyXELNNgIHhPZB3RZw9ppTeXUpdt+OYjU9vQ443y+MZ+1Y7Zfrcl8xuDQ==",
- "size": 2777772,
- "gz": 1172582
+ "sig": "FAxLNObzhXsZsUZxR1WgbbAgz2NACSJGR7vpU6r0V+7qWbEOdNVFsDWXxyUBN9JXH+ROqqAseWdGmtByo65tDA==",
+ "size": 2794421,
+ "gz": 1178113
 }
