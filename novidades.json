@@ -1,5 +1,94 @@
 [
  {
+  "version": "1.38.0",
+  "date": "2026-12-06",
+  "title": "Cinco estruturas novas",
+  "resumo": "Há cinco sítios novos para descobrir: um mosteiro nas montanhas nevadas, um iglu com uma cave secreta, palafitas no pântano, um acampamento de mineiros e uma cidade submersa no oceano quente. Todas estão abandonadas há muito tempo e foram construídas no próprio terreno.",
+  "categorias": [
+   {
+    "nome": "Ruínas de verdade",
+    "itens": [
+     "As estruturas novas estão abandonadas há séculos: paredes e telhados meio caídos, pedra com musgo e rachada, vidros partidos, tochas apagadas, portas caídas, carris arrancados, tábuas podres e entulho no chão.",
+     "A natureza tomou conta delas: trepadeiras pelas paredes e erva e fetos a crescer entre as pedras; no mar, coral e algas por cima das ruas.",
+     "Já não aparecem pousadas num terreno aplanado: cada parte assenta no chão onde está, com fundações a descer até ao terreno natural, escadas da porta até ao monte e tendas e carris a seguir as subidas e descidas."
+    ]
+   },
+   {
+    "nome": "Mosteiro das neves",
+    "itens": [
+     "Nas montanhas nevadas (e nos montes altos da taiga): um mosteiro de pedra com claustro, pátio e fonte, celas dos monges com camas, refeitório e cozinha, capela com altar à entrada e uma torre do sino.",
+     "A biblioteca tem estantes de livros a toda a volta, mesas de leitura e uma mesa de encantar; os baús têm livros e papel.",
+     "Por baixo da biblioteca, uma cripta com ossadas nos nichos, um sarcófago e um baú com tesouro (e às vezes uma relíquia)."
+    ]
+   },
+   {
+    "nome": "Iglu",
+    "itens": [
+     "Nas planícies nevadas: um iglu de neve com cama, fornalha, bancada e um baú com peixe e peles.",
+     "Debaixo do tapete vermelho do meio há uma escada secreta para o laboratório dos antigos: estantes, uma pedra rúnica, um baú (às vezes com caldo de cura) e uma jaula com um zombie aldeão preso. Uma inscrição na parede explica como o curar."
+    ]
+   },
+   {
+    "nome": "Palafitas do pântano",
+    "itens": [
+     "Uma aldeia de pescadores abandonada: cabanas de madeira sobre estacas, à volta de um terreiro com fogueira, ligadas por pontes (com uma tábua partida aqui e ali).",
+     "Cada cabana tem bancada e um baú com peixe, fio, canas de pesca e, às vezes, um barco."
+    ]
+   },
+   {
+    "nome": "Acampamento de mineiros",
+    "itens": [
+     "Nas planícies, florestas, savanas e taigas: tendas de lã (uma com cama), fogueira, caixotes e carris até à boca de uma mina.",
+     "A mina desce por uma escada com escoras de madeira até uma sala com minério à vista nas paredes, um baú com ferro, ouro e cristalite... e os mineiros antigos, que ainda lá trabalham."
+    ]
+   },
+   {
+    "nome": "Cidade submersa",
+    "itens": [
+     "No fundo do oceano quente: as ruínas de uma cidade dos antigos com praça de calcário, colunas partidas, casas sem telhado e um arco de entrada, tudo coberto de coral e algas.",
+     "No templo do meio, o altar tem dois baús com ouro, safiras e cristalite (e às vezes uma relíquia). É preciso fôlego para lá chegar."
+    ]
+   },
+   {
+    "nome": "Outras coisas",
+    "itens": [
+     "O comando /estrutura também leva a estas cinco (mosteiro, iglu, palafitas, acampamento e cidade_submersa).",
+     "As estruturas novas aparecem nos sítios ainda por explorar, também nos mundos que já existem."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "O mosteiro das neves",
+    "agora": "mosteiro.jpg"
+   },
+   {
+    "titulo": "A biblioteca do mosteiro",
+    "agora": "biblioteca.jpg"
+   },
+   {
+    "titulo": "Dentro do iglu (o tapete esconde a escada)",
+    "agora": "iglu.jpg"
+   },
+   {
+    "titulo": "O laboratório dos antigos",
+    "agora": "laboratorio.jpg"
+   },
+   {
+    "titulo": "As palafitas do pântano",
+    "agora": "palafitas.jpg"
+   },
+   {
+    "titulo": "O acampamento de mineiros",
+    "agora": "acampamento.jpg"
+   },
+   {
+    "titulo": "A cidade submersa",
+    "agora": "cidade.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.37.0",
   "date": "2026-12-06",
   "title": "Zombies e a ilha no céu",

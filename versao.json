@@ -1,9 +1,9 @@
 {
- "version": "1.37.0",
- "sha256": "8f093f7f11e608c203f527f35bc01a6e38e24770979bfb0c4b198ae2a87229a1",
- "notes": "1.37.0: zombies e zombies aldeões (com cura em três noites), mundo Ilha no céu, receitas de gravilha, areia e terra",
+ "version": "1.38.0",
+ "sha256": "1da4867892161999f7aa219d2de12655052134028d0a6ed32b712c12c5a23f15",
+ "notes": "1.38.0: cinco estruturas novas (mosteiro das neves, iglu com laboratório, palafitas, acampamento de mineiros, cidade submersa), abandonadas e integradas no terreno",
  "minShell": "1.34.1",
- "sig": "LNeV6bC6rd/u1rmzWjE6c7MMubaXtWz2PYDBeezGyhSIAV/39P6BeSvYqcHFPgsTntIp4BtxJVj+twGIC/+7Cw==",
- "size": 2831224,
- "gz": 1191427
+ "sig": "XBmKxWipC6Zi0GCy2Xz7ITPeqlF5m6Nenlw2rDJfv/mZZAfKDs17JiCBvX9i6wUKerPX9ML4D6RIfDBuoR6vDA==",
+ "size": 2872897,
+ "gz": 1206003
 }
