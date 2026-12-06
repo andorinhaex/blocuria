@@ -1,9 +1,9 @@
 {
- "version": "1.36.0",
- "sha256": "67c417f3f9b0c14c54a0cff6bf1e0a239a49818b0c6dd2297df82b2fefc72506",
- "notes": "1.36.0: selva cerrada, animais novos a dormir, corvos e abutres, /tp nome, templo da selva com escadaria inteira e entradas, espadas mais compridas, pirâmide mais leve",
+ "version": "1.37.0",
+ "sha256": "8f093f7f11e608c203f527f35bc01a6e38e24770979bfb0c4b198ae2a87229a1",
+ "notes": "1.37.0: zombies e zombies aldeões (com cura em três noites), mundo Ilha no céu, receitas de gravilha, areia e terra",
  "minShell": "1.34.1",
- "sig": "FHwA6iL9I4G9zgqyUg/09qC9f0Kjoie9dw7MUyb47nZug796vv3hcWNM/lsqWO68Rv2C4qCSEgGIhUFMBtYHBA==",
- "size": 2811410,
- "gz": 1184312
+ "sig": "LNeV6bC6rd/u1rmzWjE6c7MMubaXtWz2PYDBeezGyhSIAV/39P6BeSvYqcHFPgsTntIp4BtxJVj+twGIC/+7Cw==",
+ "size": 2831224,
+ "gz": 1191427
 }

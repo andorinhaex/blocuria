@@ -1,5 +1,79 @@
 [
  {
+  "version": "1.37.0",
+  "date": "2026-12-06",
+  "title": "Zombies e a ilha no céu",
+  "resumo": "Chegaram os zombies (e, de vez em quando, um zombie aldeão com a roupa da profissão dele, que se pode curar) e um tipo de mundo novo: a ilha no céu, onde se começa numa ilhota a flutuar com uma árvore e um baú.",
+  "categorias": [
+   {
+    "nome": "Zombies",
+    "itens": [
+     "Zombie: um morto que os antigos deixaram por enterrar. Pele verde-acinzentada, roupa gasta e rasgada (cada um com a sua, e uns são carecas), um sapato a menos, os braços esticados para a frente e os olhos azuis a brilhar no fundo das órbitas, como todos os mortos-vivos. Na lua cheia os olhos ficam vermelhos.",
+     "Zombie aldeão: em cada 21 zombies, um é um aldeão morto-vivo, com a roupa da profissão (agricultor, pastor, pescador, ferreiro ou mineiro) rasgada, pele verde e olhos azuis. As coisas da profissão (enxada, cana de pesca, martelo...) já não as traz.",
+     "Aparecem de noite à superfície e nas grutas, sozinhos ou em grupinhos de 2 ou 3, e ardem ao sol.",
+     "Largam carne podre (mata a fome, mas às vezes cai mal e a fome volta mais depressa) e, raramente, um lingote de ferro, uma cenoura ou uma batata. O zombie aldeão às vezes larga pão, ouro ou até uma safira.",
+     "Há miniaturas dos dois no modo criativo."
+    ]
+   },
+   {
+    "nome": "Curar um zombie aldeão",
+    "itens": [
+     "Faz-se um caldo de cura na bancada: uma taça, uma cenoura, uma batata, açúcar e um lingote de ouro.",
+     "Prende-se o zombie aldeão (debaixo de um teto, para não arder de manhã) e dá-se-lhe uma taça por noite, três noites seguidas (clique direito com o caldo na mão). A taça vazia volta para ti.",
+     "A cada noite a pele fica menos verde. Na manhã depois da terceira taça, acorda curado: volta a ser aldeão da mesma profissão e com as coisas dele outra vez.",
+     "Se falhares uma noite, o tratamento recomeça. Enquanto está em tratamento, o zombie aldeão não desaparece (nem quando sais do mundo).",
+     "Conquista nova: Segunda oportunidade."
+    ]
+   },
+   {
+    "nome": "Novo tipo de mundo: Ilha no céu",
+    "itens": [
+     "Começa-se numa ilhota de terra a flutuar no céu, com um carvalho e um baú. Lá em baixo não há nada: quem cai, cai no vazio (e perde o que leva, se a regra de manter o inventário estiver desligada).",
+     "O baú tem um balde de lava, dois de água e um vazio, sementes de trigo, uma cana-de-açúcar e maçãs. A ilha já começa com duas ovelhas (um macho e uma fêmea).",
+     "À medida que a ilha cresce (mais relva à volta), vão aparecendo animais de vez em quando: ovelhas, galinholas, javalins e lanudos.",
+     "Juntando água e lava faz-se pedra britada (cuidado: se a água tocar na nascente de lava, sai obsidiana). Aqui, a pedra que nasce às vezes já vem com minério: carvão, ferro, ouro, cristalite ou, muito raramente, safira.",
+     "Ao longe há uma ilha de areia com um cato e outro baú, com o que é preciso para abrir um portal para o Brasal: 10 de obsidiana, 4 núcleos de rocha-mãe e um balde de lava. Tem também sementes de melancia e de milho e areia.",
+     "O regresso do Brasal deixa o portal numa plataforma de obsidiana à altura da ilha."
+    ]
+   },
+   {
+    "nome": "Receitas novas",
+    "itens": [
+     "Pedra britada dá gravilha, e gravilha dá areia (na bancada, uma de cada vez).",
+     "Adubo com gravilha dá 2 de terra. Assim pode-se alargar a ilha."
+    ]
+   },
+   {
+    "nome": "Menus",
+    "itens": [
+     "Saiu a lista dos controlos (andar, saltar, etc.) do ecrã de criar mundo. Continua nas Opções, em Controlos."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "A ilha no céu",
+    "agora": "ilha.jpg"
+   },
+   {
+    "titulo": "O tipo de mundo novo",
+    "agora": "menu.jpg"
+   },
+   {
+    "titulo": "Zombies e zombies aldeões",
+    "agora": "zombies.jpg"
+   },
+   {
+    "titulo": "Na lua cheia, os olhos ficam vermelhos",
+    "agora": "lua.jpg"
+   },
+   {
+    "titulo": "Três noites de caldo de cura (e curado)",
+    "agora": "cura.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.36.0",
   "date": "2026-12-05",
   "title": "Selva cerrada, animais a dormir, corvos, abutres e o /tp",
