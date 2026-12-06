@@ -1,5 +1,68 @@
 [
  {
+  "version": "1.39.0",
+  "date": "2026-12-06",
+  "title": "Antas, cromeleques e ruínas a sério",
+  "resumo": "Há dois megálitos novos para descobrir, a anta e o cromeleque, e as estruturas antigas também passaram a parecer abandonadas há séculos.",
+  "categorias": [
+   {
+    "nome": "Anta",
+    "itens": [
+     "Nas planícies, florestas, savanas, taigas e no planalto calcário: uma anta com a câmara de grandes esteios de pedra, a tampa por cima (um canto já se partiu e caiu lá para dentro) e um corredor de entrada.",
+     "À volta ainda se vê o que resta da mamoa, o monte de terra que a cobria, já desfeito pela frente.",
+     "Lá dentro estão os que foram sepultados, uma pedra rúnica e um baú com ouro, cristais e safiras (e às vezes uma relíquia)."
+    ]
+   },
+   {
+    "nome": "Cromeleque",
+    "itens": [
+     "Um recinto oval de menires, uns de pé, outros caídos e alguns que já desapareceram, com um menir maior no meio gravado com runas.",
+     "Uma pedra à entrada tem uma inscrição que dá uma pista: o tesouro dos antigos está enterrado por baixo da pedra do meio."
+    ]
+   },
+   {
+    "nome": "Estruturas antigas",
+    "itens": [
+     "As aldeias abandonadas, as ruínas, as torres, os castros, as pirâmides, os templos da selva, a fortaleza da vigia e o galeão afundado ganharam musgo e rachas, trepadeiras e erva a crescer entre as pedras.",
+     "Nas aldeias abandonadas, nas torres, na fortaleza e no galeão, partes das paredes e dos telhados caíram, há vidros partidos e tochas apagadas. As pirâmides e os templos ficam de pé, para os mecanismos continuarem a funcionar.",
+     "As vilas com aldeões continuam bem tratadas."
+    ]
+   },
+   {
+    "nome": "Comandos",
+    "itens": [
+     "O comando /estrutura já leva a todas as estruturas novas: mosteiro, iglu, palafitas, acampamento, cidade_submersa, anta e cromeleque."
+    ]
+   }
+  ],
+  "fotos": [
+   {
+    "titulo": "O cromeleque",
+    "agora": "cromeleque.jpg"
+   },
+   {
+    "titulo": "O menir do meio",
+    "agora": "menir.jpg"
+   },
+   {
+    "titulo": "A anta e o que resta da mamoa",
+    "agora": "anta.jpg"
+   },
+   {
+    "titulo": "Dentro da câmara da anta",
+    "agora": "camara.jpg"
+   },
+   {
+    "titulo": "A fortaleza da vigia, tomada pelas trepadeiras",
+    "agora": "vigia.jpg"
+   },
+   {
+    "titulo": "A pirâmide da serpente",
+    "agora": "piramide.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.38.0",
   "date": "2026-12-06",
   "title": "Cinco estruturas novas",
