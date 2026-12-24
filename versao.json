@@ -1,9 +1,9 @@
 {
- "version": "1.39.0",
- "sha256": "a198ba19fc7f1365d841b94af74e12f5532d58c3a6aa168de30ab58353f4a92e",
- "notes": "1.39.0: antas e cromeleques; estruturas antigas com ar de abandonadas há séculos",
+ "version": "1.40.0",
+ "sha256": "d60e09ae78b5baf04eb54fbe8c8a3a59fba94f839c725b7b1f5df8345a82b960",
+ "notes": "1.40.0: mundo tutorial; correções ao /estrutura",
  "minShell": "1.34.1",
- "sig": "0Fo9kt8xR5hi9VI/NBeXrW1yOHzRWmEiSWHP4KE4c9BrHIGV8jesyWXGy0xHEL4JZRnC+KMZvlQhRdXL7qw+Bg==",
- "size": 2885471,
- "gz": 1210244
+ "sig": "Z7Ps7Wv5sUa+gl2Pr9sBzCk5mzmOTjlupNwgPTSvmSjjH++qJZrbMAvdWqbKT2DqIUzdnqVdfnI+5z7185X1AA==",
+ "size": 2901073,
+ "gz": 1223804
 }
